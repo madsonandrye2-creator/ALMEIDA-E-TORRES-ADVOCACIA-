@@ -91,13 +91,13 @@ export const UserAvatar: React.FC<UserAvatarProps> = ({
   };
 
   const borderClasses = {
-    thin: 'border border-[#c5a059]/60',
-    medium: 'border-2 border-[#c5a059]',
-    thick: 'border-[3px] border-[#c5a059]',
+    thin: 'border border-[#e5b31a]/60',
+    medium: 'border-2 border-[#e5b31a]',
+    thick: 'border-[3px] border-[#e5b31a]',
   };
 
   const glowClass = ringGlow 
-    ? 'shadow-[0_0_20px_rgba(197,160,89,0.45)]' 
+    ? 'shadow-[0_0_20px_rgba(229,179,26,0.45)]' 
     : 'shadow-md';
 
   const hasValidPhoto = Boolean(src && src.trim().length > 5 && !imageFailed);
@@ -118,7 +118,7 @@ export const UserAvatar: React.FC<UserAvatarProps> = ({
           sizeClasses[size]
         } ${showBorder ? borderClasses[borderWidth] : ''} ${glowClass} ${
           !hasValidPhoto
-            ? `bg-gradient-to-br ${getBackgroundGradient()} text-[#f6e088]`
+            ? `bg-gradient-to-br ${getBackgroundGradient()} text-[#ffd23f]`
             : 'bg-slate-800'
         }`}
       >
@@ -139,9 +139,9 @@ export const UserAvatar: React.FC<UserAvatarProps> = ({
             
             {/* Elegant Serif Initial with Golden Gradient & Shadow */}
             <span
-              className="font-serif-title font-black text-[#f6e088] drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] tracking-tight transform group-hover:scale-110 transition-transform select-none"
+              className="font-serif-title font-black text-[#ffd23f] drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] tracking-tight transform group-hover:scale-110 transition-transform select-none"
               style={{
-                textShadow: '0 1px 3px rgba(0,0,0,0.7), 0 0 10px rgba(197,160,89,0.3)',
+                textShadow: '0 1px 3px rgba(0,0,0,0.7), 0 0 10px rgba(229,179,26,0.3)',
               }}
             >
               {initial}
@@ -149,7 +149,7 @@ export const UserAvatar: React.FC<UserAvatarProps> = ({
 
             {/* Micro Gold Accent Dot for extra refinement on larger sizes */}
             {(size === 'xl' || size === '2xl' || size === '3xl') && (
-              <span className="absolute bottom-1 right-2 w-1.5 h-1.5 rounded-full bg-[#f6e088] opacity-60 shadow-[0_0_4px_#f6e088]" />
+              <span className="absolute bottom-1 right-2 w-1.5 h-1.5 rounded-full bg-[#ffd23f] opacity-60 shadow-[0_0_4px_#ffd23f]" />
             )}
           </div>
         )}
@@ -160,7 +160,7 @@ export const UserAvatar: React.FC<UserAvatarProps> = ({
         <button
           type="button"
           onClick={onEditClick}
-          className="absolute -bottom-1 -right-1 bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] p-1.5 rounded-full shadow-lg border-2 border-white transition-all transform hover:scale-110 cursor-pointer"
+          className="absolute -bottom-1 -right-1 bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] p-1.5 rounded-full shadow-lg border-2 border-white transition-all transform hover:scale-110 cursor-pointer"
           title="Alterar foto de perfil"
           aria-label="Alterar foto de perfil"
         >

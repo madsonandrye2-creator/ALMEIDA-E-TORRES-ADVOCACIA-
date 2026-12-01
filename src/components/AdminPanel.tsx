@@ -413,14 +413,14 @@ export const AdminPanel: React.FC = () => {
     <div className="min-h-screen bg-slate-100 text-slate-800 pb-24">
       {/* Toast feedback */}
       {successToast && (
-        <div className="fixed bottom-6 right-6 z-50 bg-[#180309] text-white border-2 border-[#c5a059] px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 animate-fade-in">
-          <CheckCircle2 className="w-5 h-5 text-[#c5a059]" />
+        <div className="fixed bottom-6 right-6 z-50 bg-[#180309] text-white border-2 border-[#e5b31a] px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 animate-fade-in">
+          <CheckCircle2 className="w-5 h-5 text-[#e5b31a]" />
           <span className="text-xs font-bold">{successToast}</span>
         </div>
       )}
 
       {/* Admin Top Header */}
-      <div className="bg-[#180309] text-white border-b border-[#c5a059]/40 sticky top-0 z-30 shadow-md">
+      <div className="bg-[#180309] text-white border-b border-[#e5b31a]/40 sticky top-0 z-30 shadow-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-4">
             <BrandLogo 
@@ -428,7 +428,7 @@ export const AdminPanel: React.FC = () => {
               variant="admin" 
               onClick={() => setActiveView('home')} 
             />
-            <span className="hidden sm:inline-block text-[10px] bg-[#c5a059] text-[#180309] px-2 py-0.5 rounded font-black tracking-wider uppercase">
+            <span className="hidden sm:inline-block text-[10px] bg-[#e5b31a] text-[#180309] px-2 py-0.5 rounded font-black tracking-wider uppercase">
               PAINEL ADMIN
             </span>
           </div>
@@ -470,7 +470,7 @@ export const AdminPanel: React.FC = () => {
                 : 'text-slate-600 hover:bg-slate-50'
             }`}
           >
-            <LayoutDashboard className="w-4 h-4 text-[#c5a059]" />
+            <LayoutDashboard className="w-4 h-4 text-[#e5b31a]" />
             <span>Visão Geral</span>
           </button>
 
@@ -482,7 +482,7 @@ export const AdminPanel: React.FC = () => {
                 : 'text-slate-600 hover:bg-slate-50'
             }`}
           >
-            <Briefcase className="w-4 h-4 text-[#c5a059]" />
+            <Briefcase className="w-4 h-4 text-[#e5b31a]" />
             <span>Processos ({processes.length})</span>
           </button>
 
@@ -494,7 +494,7 @@ export const AdminPanel: React.FC = () => {
                 : 'text-slate-600 hover:bg-slate-50'
             }`}
           >
-            <Users className="w-4 h-4 text-[#c5a059]" />
+            <Users className="w-4 h-4 text-[#e5b31a]" />
             <span>Clientes ({clients.length})</span>
           </button>
 
@@ -506,7 +506,7 @@ export const AdminPanel: React.FC = () => {
                 : 'text-slate-600 hover:bg-slate-50'
             }`}
           >
-            <Scale className="w-4 h-4 text-[#c5a059]" />
+            <Scale className="w-4 h-4 text-[#e5b31a]" />
             <span>Advogados ({lawyers.length})</span>
           </button>
 
@@ -518,7 +518,7 @@ export const AdminPanel: React.FC = () => {
                 : 'text-slate-600 hover:bg-slate-50'
             }`}
           >
-            <Layers className="w-4 h-4 text-[#c5a059]" />
+            <Layers className="w-4 h-4 text-[#e5b31a]" />
             <span>Áreas de Atuação ({practiceAreas.length})</span>
           </button>
 
@@ -530,7 +530,7 @@ export const AdminPanel: React.FC = () => {
                 : 'text-slate-600 hover:bg-slate-50'
             }`}
           >
-            <MessageSquare className="w-4 h-4 text-[#c5a059]" />
+            <MessageSquare className="w-4 h-4 text-[#e5b31a]" />
             <span>Solicitações ({contactRequests.length})</span>
             {pendingRequestsCount > 0 && (
               <span className="w-2 h-2 rounded-full bg-red-500 animate-ping absolute top-2 right-2" />
@@ -545,7 +545,7 @@ export const AdminPanel: React.FC = () => {
                 : 'text-slate-600 hover:bg-slate-50'
             }`}
           >
-            <Bell className="w-4 h-4 text-[#c5a059]" />
+            <Bell className="w-4 h-4 text-[#e5b31a]" />
             <span>Alertas & Manutenção ({systemAlerts.length})</span>
             {unreadAlertsCount > 0 && (
               <span className="bg-red-500 text-white text-[10px] font-black px-1.5 py-0.2 rounded-full animate-pulse shadow-sm">
@@ -562,7 +562,7 @@ export const AdminPanel: React.FC = () => {
                 : 'text-slate-600 hover:bg-slate-50'
             }`}
           >
-            <Settings className="w-4 h-4 text-[#c5a059]" />
+            <Settings className="w-4 h-4 text-[#e5b31a]" />
             <span>Informações do Site</span>
           </button>
         </div>
@@ -591,7 +591,7 @@ export const AdminPanel: React.FC = () => {
                   <span className="text-xs uppercase font-bold text-slate-400 block mb-1">
                     Processos Ativos
                   </span>
-                  <div className="font-serif-title text-3xl font-extrabold text-[#b38e42]">
+                  <div className="font-serif-title text-3xl font-extrabold text-[#b8860b]">
                     {activeProcessesCount}
                   </div>
                   <span className="text-[11px] text-slate-500 mt-1 block">Em andamento na Justiça</span>
@@ -637,14 +637,14 @@ export const AdminPanel: React.FC = () => {
               <div className="lg:col-span-8 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
                 <div className="flex items-center justify-between mb-6 pb-3 border-b border-slate-100">
                   <h3 className="font-serif-title text-lg font-bold text-[#240710] flex items-center gap-2">
-                    <Briefcase className="w-5 h-5 text-[#c5a059]" />
+                    <Briefcase className="w-5 h-5 text-[#e5b31a]" />
                     Últimos Processos Atualizados
                   </h3>
                   <button
                     onClick={() => setIsNewProcessModalOpen(true)}
                     className="bg-[#240710] hover:bg-[#3d0f1e] text-white text-xs font-bold px-3.5 py-2 rounded-lg transition-colors flex items-center gap-1"
                   >
-                    <Plus className="w-3.5 h-3.5 text-[#c5a059]" />
+                    <Plus className="w-3.5 h-3.5 text-[#e5b31a]" />
                     <span>Novo Processo</span>
                   </button>
                 </div>
@@ -653,7 +653,7 @@ export const AdminPanel: React.FC = () => {
                   {processes.slice(0, 4).map((proc) => (
                     <div
                       key={proc.id}
-                      className="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-[#c5a059] transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                      className="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-[#e5b31a] transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-3"
                     >
                       <div>
                         <div className="flex items-center gap-2 mb-1">
@@ -679,7 +679,7 @@ export const AdminPanel: React.FC = () => {
                             });
                             setIsAdvanceStatusModalOpen(true);
                           }}
-                          className="bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] text-xs font-bold px-3 py-1.5 rounded-lg transition-colors"
+                          className="bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] text-xs font-bold px-3 py-1.5 rounded-lg transition-colors"
                         >
                           Atualizar Andamento
                         </button>
@@ -693,7 +693,7 @@ export const AdminPanel: React.FC = () => {
                 <div>
                   <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
                     <h3 className="font-serif-title text-base font-bold text-[#240710] flex items-center gap-2">
-                      <MessageSquare className="w-4 h-4 text-[#c5a059]" />
+                      <MessageSquare className="w-4 h-4 text-[#e5b31a]" />
                       Novas Mensagens do Site
                     </h3>
                   </div>
@@ -759,7 +759,7 @@ export const AdminPanel: React.FC = () => {
                     onClick={() => setIsNewClientModalOpen(true)}
                     className="bg-[#240710] hover:bg-[#3d0f1e] text-white font-bold text-xs px-3.5 py-2 rounded-lg transition-colors flex items-center gap-1"
                   >
-                    <Plus className="w-3.5 h-3.5 text-[#c5a059]" />
+                    <Plus className="w-3.5 h-3.5 text-[#e5b31a]" />
                     <span>Cadastrar Manualmente</span>
                   </button>
                 </div>
@@ -771,11 +771,11 @@ export const AdminPanel: React.FC = () => {
                   return (
                     <div
                       key={client.id}
-                      className="bg-slate-50 rounded-xl p-4 border border-slate-200 hover:border-[#c5a059] transition-all flex flex-col justify-between"
+                      className="bg-slate-50 rounded-xl p-4 border border-slate-200 hover:border-[#e5b31a] transition-all flex flex-col justify-between"
                     >
                       <div>
                         <div className="flex items-center justify-between gap-2 mb-2">
-                          <span className="text-[10px] font-mono font-bold bg-[#c5a059]/15 text-[#916b24] px-2 py-0.5 rounded">
+                          <span className="text-[10px] font-mono font-bold bg-[#e5b31a]/15 text-[#9e7006] px-2 py-0.5 rounded">
                             {client.cpf || 'Sem CPF'}
                           </span>
                           <span className="text-[10px] text-slate-400">
@@ -817,7 +817,7 @@ export const AdminPanel: React.FC = () => {
                           className="flex-1 bg-[#240710] hover:bg-[#3d0f1e] text-white text-[11px] font-bold py-1.5 px-2 rounded-lg flex items-center justify-center gap-1 transition-colors"
                           title="Vincular Novo Processo a este Cliente"
                         >
-                          <Briefcase className="w-3 h-3 text-[#c5a059]" />
+                          <Briefcase className="w-3 h-3 text-[#e5b31a]" />
                           <span>+ Processo</span>
                         </button>
 
@@ -867,7 +867,7 @@ export const AdminPanel: React.FC = () => {
                 onClick={() => setIsNewProcessModalOpen(true)}
                 className="bg-[#240710] hover:bg-[#3d0f1e] text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg transition-colors flex items-center gap-2 shadow-sm"
               >
-                <Plus className="w-4 h-4 text-[#c5a059]" />
+                <Plus className="w-4 h-4 text-[#e5b31a]" />
                 <span>Cadastrar Novo Processo</span>
               </button>
             </div>
@@ -893,7 +893,7 @@ export const AdminPanel: React.FC = () => {
                 .map((proc) => (
                   <div
                     key={proc.id}
-                    className="bg-slate-50 border border-slate-200 rounded-xl p-5 hover:border-[#c5a059] transition-all space-y-4"
+                    className="bg-slate-50 border border-slate-200 rounded-xl p-5 hover:border-[#e5b31a] transition-all space-y-4"
                   >
                     <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
                       <div>
@@ -932,7 +932,7 @@ export const AdminPanel: React.FC = () => {
                             });
                             setIsAdvanceStatusModalOpen(true);
                           }}
-                          className="bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] font-extrabold text-xs px-4 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-colors"
+                          className="bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] font-extrabold text-xs px-4 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-colors"
                         >
                           <Clock className="w-3.5 h-3.5" />
                           <span>Avançar Status</span>
@@ -993,17 +993,17 @@ export const AdminPanel: React.FC = () => {
                 onClick={() => setIsNewClientModalOpen(true)}
                 className="bg-[#240710] hover:bg-[#3d0f1e] text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg transition-colors flex items-center gap-2 shadow-sm"
               >
-                <Plus className="w-4 h-4 text-[#c5a059]" />
+                <Plus className="w-4 h-4 text-[#e5b31a]" />
                 <span>Novo Cliente</span>
               </button>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
               {clients.map((client) => (
-                <div key={client.id} className="bg-slate-50 rounded-xl p-5 border border-slate-200 flex flex-col justify-between hover:border-[#c5a059] transition-all">
+                <div key={client.id} className="bg-slate-50 rounded-xl p-5 border border-slate-200 flex flex-col justify-between hover:border-[#e5b31a] transition-all">
                   <div>
                     <div className="flex items-center justify-between mb-3">
-                      <span className="text-xs font-mono font-bold text-[#b38e42]">
+                      <span className="text-xs font-mono font-bold text-[#b8860b]">
                         {client.cpf || 'Sem CPF'}
                       </span>
                       <span className="text-[10px] bg-slate-200 text-slate-700 px-2 py-0.5 rounded font-semibold font-mono">
@@ -1094,14 +1094,14 @@ export const AdminPanel: React.FC = () => {
                 onClick={() => setIsNewLawyerModalOpen(true)}
                 className="bg-[#240710] hover:bg-[#3d0f1e] text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg transition-colors flex items-center gap-2 shadow-sm"
               >
-                <Plus className="w-4 h-4 text-[#c5a059]" />
+                <Plus className="w-4 h-4 text-[#e5b31a]" />
                 <span>Adicionar Advogado</span>
               </button>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {lawyers.map((lawyer) => (
-                <div key={lawyer.id} className="bg-slate-50 rounded-xl p-5 border border-slate-200 flex flex-col justify-between hover:border-[#c5a059] transition-all">
+                <div key={lawyer.id} className="bg-slate-50 rounded-xl p-5 border border-slate-200 flex flex-col justify-between hover:border-[#e5b31a] transition-all">
                   <div>
                     <div className="flex items-center gap-3 mb-3">
                       <UserAvatar
@@ -1114,7 +1114,7 @@ export const AdminPanel: React.FC = () => {
                       <div>
                         <h4 className="font-bold text-sm text-[#240710]">{lawyer.name}</h4>
                         <span className="text-xs text-slate-500 font-mono">{lawyer.oab}</span>
-                        <p className="text-[11px] font-semibold text-[#b38e42]">{lawyer.roleTitle}</p>
+                        <p className="text-[11px] font-semibold text-[#b8860b]">{lawyer.roleTitle}</p>
                       </div>
                     </div>
 
@@ -1130,7 +1130,7 @@ export const AdminPanel: React.FC = () => {
                       }}
                       className="text-slate-700 hover:text-[#240710] font-bold flex items-center gap-1"
                     >
-                      <Edit3 className="w-3.5 h-3.5 text-[#c5a059]" />
+                      <Edit3 className="w-3.5 h-3.5 text-[#e5b31a]" />
                       <span>Editar Advogado</span>
                     </button>
                     <button
@@ -1170,17 +1170,17 @@ export const AdminPanel: React.FC = () => {
                 onClick={() => setIsNewAreaModalOpen(true)}
                 className="bg-[#240710] hover:bg-[#3d0f1e] text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg transition-colors flex items-center gap-2 shadow-sm"
               >
-                <Plus className="w-4 h-4 text-[#c5a059]" />
+                <Plus className="w-4 h-4 text-[#e5b31a]" />
                 <span>Nova Área de Atuação</span>
               </button>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {practiceAreas.map((area) => (
-                <div key={area.id} className="bg-slate-50 rounded-xl p-5 border border-slate-200 flex flex-col justify-between hover:border-[#c5a059] transition-all">
+                <div key={area.id} className="bg-slate-50 rounded-xl p-5 border border-slate-200 flex flex-col justify-between hover:border-[#e5b31a] transition-all">
                   <div>
                     <div className="flex items-center gap-2 mb-2">
-                      <div className="w-8 h-8 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] flex items-center justify-center text-[#b38e42]">
+                      <div className="w-8 h-8 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] flex items-center justify-center text-[#b8860b]">
                         <Scale className="w-4 h-4" />
                       </div>
                       <h4 className="font-serif-title font-bold text-sm text-[#240710]">
@@ -1212,7 +1212,7 @@ export const AdminPanel: React.FC = () => {
                       }}
                       className="text-slate-700 hover:text-[#240710] font-bold flex items-center gap-1"
                     >
-                      <Edit3 className="w-3.5 h-3.5 text-[#c5a059]" />
+                      <Edit3 className="w-3.5 h-3.5 text-[#e5b31a]" />
                       <span>Editar Área</span>
                     </button>
                     <button
@@ -1253,7 +1253,7 @@ export const AdminPanel: React.FC = () => {
               {contactRequests.map((req) => (
                 <div 
                   key={req.id}
-                  className="bg-slate-50 rounded-xl p-5 border border-slate-200 hover:border-[#c5a059] transition-all space-y-3"
+                  className="bg-slate-50 rounded-xl p-5 border border-slate-200 hover:border-[#e5b31a] transition-all space-y-3"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex items-center gap-2">
@@ -1338,7 +1338,7 @@ export const AdminPanel: React.FC = () => {
                 onClick={handleSaveSettings}
                 className="bg-[#240710] hover:bg-[#3d0f1e] text-white font-bold text-xs uppercase tracking-wider px-6 py-2.5 rounded-lg flex items-center gap-2 shadow-md transition-all self-start sm:self-auto"
               >
-                <Save className="w-4 h-4 text-[#c5a059]" />
+                <Save className="w-4 h-4 text-[#e5b31a]" />
                 <span>Salvar Informações</span>
               </button>
             </div>
@@ -1349,7 +1349,7 @@ export const AdminPanel: React.FC = () => {
               <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-4">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 border-b border-slate-200">
                   <h4 className="font-serif-title text-sm font-bold text-[#240710] flex items-center gap-2">
-                    <Palette className="w-4 h-4 text-[#c5a059]" />
+                    <Palette className="w-4 h-4 text-[#e5b31a]" />
                     Logomarca da Empresa &amp; Identidade Visual
                   </h4>
                   <span className="text-[11px] text-slate-500">
@@ -1371,7 +1371,7 @@ export const AdminPanel: React.FC = () => {
               {/* SECTION A: Banner Principal / Hero */}
               <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-4">
                 <h4 className="font-serif-title text-sm font-bold text-[#240710] flex items-center gap-2">
-                  <Sparkles className="w-4 h-4 text-[#c5a059]" />
+                  <Sparkles className="w-4 h-4 text-[#e5b31a]" />
                   Banner Principal do Site (Página Inicial / Hero)
                 </h4>
 
@@ -1418,7 +1418,7 @@ export const AdminPanel: React.FC = () => {
               {/* SECTION B: Números e Estatísticas */}
               <div className="bg-slate-50 p-6 rounded-xl border border-slate-200">
                 <h4 className="font-serif-title text-sm font-bold text-[#240710] mb-4 flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#c5a059]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#e5b31a]" />
                   Números em Destaque no Site (Estatísticas Institucionais)
                 </h4>
                 
@@ -1479,7 +1479,7 @@ export const AdminPanel: React.FC = () => {
               <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-4">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 border-b border-slate-200">
                   <h4 className="font-serif-title text-sm font-bold text-[#240710] flex items-center gap-2">
-                    <Phone className="w-4 h-4 text-[#c5a059]" />
+                    <Phone className="w-4 h-4 text-[#e5b31a]" />
                     Telefones, WhatsApp &amp; Comunicação
                   </h4>
                   <span className="text-[11px] text-slate-500">
@@ -1549,7 +1549,7 @@ export const AdminPanel: React.FC = () => {
                         className="bg-[#240710] hover:bg-[#3d0f1e] text-white text-xs font-bold px-3 py-2 rounded-lg flex items-center gap-1 flex-shrink-0 transition-colors"
                         title="Testar discagem"
                       >
-                        <Phone className="w-3.5 h-3.5 text-[#c5a059]" />
+                        <Phone className="w-3.5 h-3.5 text-[#e5b31a]" />
                         <span>Ligar</span>
                       </a>
                     </div>
@@ -1576,7 +1576,7 @@ export const AdminPanel: React.FC = () => {
               {/* SECTION C: E-mails Oficiais & Horário */}
               <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-4">
                 <h4 className="font-serif-title text-sm font-bold text-[#240710] flex items-center gap-2">
-                  <Mail className="w-4 h-4 text-[#c5a059]" />
+                  <Mail className="w-4 h-4 text-[#e5b31a]" />
                   E-mails Institucionais &amp; Expediente
                 </h4>
 
@@ -1598,7 +1598,7 @@ export const AdminPanel: React.FC = () => {
                         className="bg-[#240710] hover:bg-[#3d0f1e] text-white text-xs font-bold px-3 py-2 rounded-lg flex items-center gap-1 flex-shrink-0 transition-colors"
                         title="Testar envio de e-mail"
                       >
-                        <Mail className="w-3.5 h-3.5 text-[#c5a059]" />
+                        <Mail className="w-3.5 h-3.5 text-[#e5b31a]" />
                         <span>Enviar</span>
                       </a>
                     </div>
@@ -1636,7 +1636,7 @@ export const AdminPanel: React.FC = () => {
               <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-4">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 border-b border-slate-200">
                   <h4 className="font-serif-title text-sm font-bold text-[#240710] flex items-center gap-2">
-                    <MapPin className="w-4 h-4 text-[#c5a059]" />
+                    <MapPin className="w-4 h-4 text-[#e5b31a]" />
                     Localização, Endereço Físico &amp; Rota (Google Maps)
                   </h4>
                   <span className="text-[11px] text-slate-500">
@@ -1713,7 +1713,7 @@ export const AdminPanel: React.FC = () => {
                         href={settingsForm.mapsUrl || `https://maps.google.com/?q=${encodeURIComponent(`${settingsForm.address}, ${settingsForm.cityState}`)}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="bg-[#c5a059] hover:bg-[#b38e42] text-[#180309] text-xs font-bold px-3 py-2 rounded-lg flex items-center gap-1 flex-shrink-0 transition-colors"
+                        className="bg-[#e5b31a] hover:bg-[#b8860b] text-[#180309] text-xs font-bold px-3 py-2 rounded-lg flex items-center gap-1 flex-shrink-0 transition-colors"
                         title="Ver rota no Google Maps"
                       >
                         <MapPin className="w-3.5 h-3.5" />
@@ -1727,7 +1727,7 @@ export const AdminPanel: React.FC = () => {
               {/* SECTION E: Identidade e Slogan */}
               <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-4">
                 <h4 className="font-serif-title text-sm font-bold text-[#240710] flex items-center gap-2">
-                  <Scale className="w-4 h-4 text-[#c5a059]" />
+                  <Scale className="w-4 h-4 text-[#e5b31a]" />
                   Identidade do Escritório &amp; Slogan Institucional
                 </h4>
 
@@ -1757,7 +1757,7 @@ export const AdminPanel: React.FC = () => {
               {/* SECTION D: História e Textos Institucionais */}
               <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-4">
                 <h4 className="font-serif-title text-sm font-bold text-[#240710] flex items-center gap-2">
-                  <FileText className="w-4 h-4 text-[#c5a059]" />
+                  <FileText className="w-4 h-4 text-[#e5b31a]" />
                   Textos Institucionais (Página Sobre Nós)
                 </h4>
 
@@ -1807,7 +1807,7 @@ export const AdminPanel: React.FC = () => {
               {/* SECTION E: Redes Sociais */}
               <div className="bg-slate-50 p-6 rounded-xl border border-slate-200">
                 <h4 className="font-serif-title text-sm font-bold text-[#240710] mb-4 flex items-center gap-2">
-                  <Share2 className="w-4 h-4 text-[#c5a059]" />
+                  <Share2 className="w-4 h-4 text-[#e5b31a]" />
                   Links de Redes Sociais
                 </h4>
 
@@ -1865,7 +1865,7 @@ export const AdminPanel: React.FC = () => {
                   type="submit"
                   className="bg-[#240710] hover:bg-[#3d0f1e] text-white font-bold text-xs uppercase tracking-wider px-8 py-3.5 rounded-lg flex items-center gap-2 shadow-lg"
                 >
-                  <Save className="w-4 h-4 text-[#c5a059]" />
+                  <Save className="w-4 h-4 text-[#e5b31a]" />
                   <span>Salvar Todas as Alterações</span>
                 </button>
               </div>
@@ -1881,7 +1881,7 @@ export const AdminPanel: React.FC = () => {
       {/* MODAL: Cadastrar Novo Processo */}
       {isNewProcessModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative max-h-[90vh] overflow-y-auto">
+          <div className="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative max-h-[90vh] overflow-y-auto">
             <button
               onClick={() => setIsNewProcessModalOpen(false)}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700"
@@ -2031,7 +2031,7 @@ export const AdminPanel: React.FC = () => {
       {/* MODAL: Atualizar Andamento do Processo */}
       {isAdvanceStatusModalOpen && selectedProcess && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative">
+          <div className="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative">
             <button
               onClick={() => setIsAdvanceStatusModalOpen(false)}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700"
@@ -2111,7 +2111,7 @@ export const AdminPanel: React.FC = () => {
       {/* MODAL: Editar Processo */}
       {isEditProcessModalOpen && selectedProcess && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative max-h-[90vh] overflow-y-auto">
+          <div className="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative max-h-[90vh] overflow-y-auto">
             <button
               onClick={() => setIsEditProcessModalOpen(false)}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700"
@@ -2199,7 +2199,7 @@ export const AdminPanel: React.FC = () => {
       {/* MODAL: Cadastrar Novo Cliente */}
       {isNewClientModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative">
+          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative">
             <button
               onClick={() => setIsNewClientModalOpen(false)}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700"
@@ -2310,7 +2310,7 @@ export const AdminPanel: React.FC = () => {
       {/* MODAL: Editar Cliente */}
       {isEditClientModalOpen && selectedClient && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative">
+          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative">
             <button
               onClick={() => setIsEditClientModalOpen(false)}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700"
@@ -2411,7 +2411,7 @@ export const AdminPanel: React.FC = () => {
       {/* MODAL: Cadastrar Novo Advogado */}
       {isNewLawyerModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative max-h-[90vh] overflow-y-auto">
+          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative max-h-[90vh] overflow-y-auto">
             <button
               onClick={() => setIsNewLawyerModalOpen(false)}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700"
@@ -2518,7 +2518,7 @@ export const AdminPanel: React.FC = () => {
       {/* MODAL: Editar Advogado */}
       {isEditLawyerModalOpen && selectedLawyer && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative max-h-[90vh] overflow-y-auto">
+          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative max-h-[90vh] overflow-y-auto">
             <button
               onClick={() => setIsEditLawyerModalOpen(false)}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700"
@@ -2639,7 +2639,7 @@ export const AdminPanel: React.FC = () => {
       {/* MODAL: Nova Área de Atuação */}
       {isNewAreaModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative max-h-[90vh] overflow-y-auto">
+          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative max-h-[90vh] overflow-y-auto">
             <button
               onClick={() => setIsNewAreaModalOpen(false)}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700"
@@ -2721,7 +2721,7 @@ export const AdminPanel: React.FC = () => {
       {/* MODAL: Editar Área de Atuação */}
       {isEditAreaModalOpen && selectedArea && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative max-h-[90vh] overflow-y-auto">
+          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative max-h-[90vh] overflow-y-auto">
             <button
               onClick={() => setIsEditAreaModalOpen(false)}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700"

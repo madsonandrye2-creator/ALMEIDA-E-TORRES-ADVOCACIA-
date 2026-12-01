@@ -52,9 +52,9 @@ export const Header: React.FC = () => {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-[#180309]/95 backdrop-blur-md border-b border-[#c5a059]/40 text-white transition-all shadow-xl">
+    <header className="sticky top-0 z-50 bg-[#180309]/95 backdrop-blur-md border-b border-[#e5b31a]/40 text-white transition-all shadow-xl">
       {/* Radiant Gold Shimmer Top Bar Line */}
-      <div className="h-[2.5px] w-full bg-gradient-to-r from-[#b38e42] via-[#f6e088] to-[#b38e42] shadow-[0_0_15px_rgba(246,224,136,0.7)]" />
+      <div className="h-[2.5px] w-full bg-gradient-to-r from-[#b8860b] via-[#ffd23f] to-[#b8860b] shadow-[0_0_15px_rgba(255,210,63,0.7)]" />
 
       {/* Top micro-bar */}
       <div className="bg-[#1c050b] border-b border-white/5 py-1.5 px-4 sm:px-8 text-xs text-slate-300">
@@ -70,11 +70,11 @@ export const Header: React.FC = () => {
             </span>
 
             <span className="hidden sm:flex items-center text-slate-300">
-              <Clock className="w-3.5 h-3.5 mr-1.5 text-[#c5a059]" />
+              <Clock className="w-3.5 h-3.5 mr-1.5 text-[#e5b31a]" />
               {officeSettings.workingHours}
             </span>
             <span className="hidden lg:inline-flex items-center text-slate-300">
-              <Shield className="w-3.5 h-3.5 mr-1.5 text-[#c5a059]" />
+              <Shield className="w-3.5 h-3.5 mr-1.5 text-[#e5b31a]" />
               Especialistas em Direito Trabalhista
             </span>
           </div>
@@ -82,9 +82,9 @@ export const Header: React.FC = () => {
           <div className="flex items-center space-x-4 ml-auto">
             <a 
               href={`tel:${officeSettings.phone.replace(/\D/g, '')}`} 
-              className="hidden sm:inline-flex items-center font-semibold text-slate-200 hover:text-[#f6e088] transition-colors"
+              className="hidden sm:inline-flex items-center font-semibold text-slate-200 hover:text-[#ffd23f] transition-colors"
             >
-              <Phone className="w-3 h-3 mr-1 text-[#c5a059]" />
+              <Phone className="w-3 h-3 mr-1 text-[#e5b31a]" />
               {officeSettings.phone}
             </a>
             
@@ -101,7 +101,7 @@ export const Header: React.FC = () => {
                 </span>
                 <button
                   onClick={() => setActiveView(currentUser.role === 'admin' ? 'admin-panel' : 'client-area')}
-                  className="text-xs bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] px-2.5 py-1 rounded font-black border border-[#f6e088] transition-all shadow"
+                  className="text-xs bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] px-2.5 py-1 rounded font-black border border-[#ffd23f] transition-all shadow"
                 >
                   {currentUser.role === 'admin' ? 'Painel Admin' : 'Meu Painel'}
                 </button>
@@ -117,9 +117,9 @@ export const Header: React.FC = () => {
               <div className="flex items-center space-x-3">
                 <button
                   onClick={() => openAuthModal('client')}
-                  className="text-xs text-slate-200 hover:text-[#f6e088] font-bold flex items-center transition-colors bg-white/5 hover:bg-white/10 px-2.5 py-1 rounded-md border border-white/10 shadow-sm"
+                  className="text-xs text-slate-200 hover:text-[#ffd23f] font-bold flex items-center transition-colors bg-white/5 hover:bg-white/10 px-2.5 py-1 rounded-md border border-white/10 shadow-sm"
                 >
-                  <UserIcon className="w-3.5 h-3.5 mr-1.5 text-[#c5a059]" />
+                  <UserIcon className="w-3.5 h-3.5 mr-1.5 text-[#e5b31a]" />
                   Portal do Cliente
                 </button>
               </div>
@@ -141,10 +141,10 @@ export const Header: React.FC = () => {
           {currentUser?.role === 'admin' && (
             <button
               onClick={() => setIsLogoModalOpen(true)}
-              className="bg-[#240710] hover:bg-[#3d0f1e] text-[#f6e088] hover:text-white border border-[#c5a059] px-2 py-1 rounded-lg text-[10px] font-bold transition-all shadow-md flex items-center gap-1 cursor-pointer ml-1"
+              className="bg-[#240710] hover:bg-[#3d0f1e] text-[#ffd23f] hover:text-white border border-[#e5b31a] px-2 py-1 rounded-lg text-[10px] font-bold transition-all shadow-md flex items-center gap-1 cursor-pointer ml-1"
               title="Trocar Logomarca da Empresa (Admin)"
             >
-              <Edit3 className="w-3 h-3 text-[#c5a059]" />
+              <Edit3 className="w-3 h-3 text-[#e5b31a]" />
               <span className="hidden sm:inline">Trocar Logo</span>
             </button>
           )}
@@ -155,25 +155,25 @@ export const Header: React.FC = () => {
           <nav className="flex items-center gap-3.5 xl:gap-5 text-xs xl:text-sm font-semibold">
             <button
               onClick={() => scrollToSection('hero')}
-              className={`whitespace-nowrap transition-colors hover:text-[#f6e088] cursor-pointer ${activeView === 'home' ? 'text-[#f6e088]' : 'text-slate-200'}`}
+              className={`whitespace-nowrap transition-colors hover:text-[#ffd23f] cursor-pointer ${activeView === 'home' ? 'text-[#ffd23f]' : 'text-slate-200'}`}
             >
               Início
             </button>
             <button
               onClick={() => scrollToSection('sobre')}
-              className="whitespace-nowrap text-slate-200 hover:text-[#f6e088] transition-colors cursor-pointer"
+              className="whitespace-nowrap text-slate-200 hover:text-[#ffd23f] transition-colors cursor-pointer"
             >
               O Escritório
             </button>
             <button
               onClick={() => scrollToSection('areas')}
-              className="whitespace-nowrap text-slate-200 hover:text-[#f6e088] transition-colors cursor-pointer"
+              className="whitespace-nowrap text-slate-200 hover:text-[#ffd23f] transition-colors cursor-pointer"
             >
               Áreas de Atuação
             </button>
             <button
               onClick={() => scrollToSection('equipe')}
-              className="whitespace-nowrap text-slate-200 hover:text-[#f6e088] transition-colors cursor-pointer"
+              className="whitespace-nowrap text-slate-200 hover:text-[#ffd23f] transition-colors cursor-pointer"
             >
               Nossa Equipe
             </button>
@@ -185,14 +185,14 @@ export const Header: React.FC = () => {
                   openAuthModal('client');
                 }
               }}
-              className="whitespace-nowrap text-[#f6e088] hover:text-white transition-colors inline-flex items-center gap-1.5 font-bold bg-[#240710] border border-[#c5a059]/40 px-2.5 py-1 rounded-lg shadow-sm text-xs cursor-pointer"
+              className="whitespace-nowrap text-[#ffd23f] hover:text-white transition-colors inline-flex items-center gap-1.5 font-bold bg-[#240710] border border-[#e5b31a]/40 px-2.5 py-1 rounded-lg shadow-sm text-xs cursor-pointer"
             >
-              <Briefcase className="w-3.5 h-3.5 text-[#c5a059] flex-shrink-0" />
+              <Briefcase className="w-3.5 h-3.5 text-[#e5b31a] flex-shrink-0" />
               <span>Acompanhe seu Processo</span>
             </button>
             <button
               onClick={() => scrollToSection('contato')}
-              className="whitespace-nowrap text-slate-200 hover:text-[#f6e088] transition-colors cursor-pointer"
+              className="whitespace-nowrap text-slate-200 hover:text-[#ffd23f] transition-colors cursor-pointer"
             >
               Contato
             </button>
@@ -202,7 +202,7 @@ export const Header: React.FC = () => {
           <div className="flex items-center flex-shrink-0 pl-1 xl:pl-2">
             <button
               onClick={handleWhatsAppClick}
-              className="whitespace-nowrap bg-gradient-to-r from-[#c5a059] via-[#f6e088] to-[#c5a059] hover:brightness-110 text-[#180309] font-black text-xs uppercase tracking-wider px-3.5 xl:px-4.5 py-2.5 rounded-lg shadow-[0_0_20px_rgba(197,160,89,0.4)] hover:shadow-[0_0_30px_rgba(246,224,136,0.6)] transition-all flex items-center gap-2 cursor-pointer transform hover:scale-105 active:scale-95 flex-shrink-0"
+              className="whitespace-nowrap bg-gradient-to-r from-[#e5b31a] via-[#ffd23f] to-[#e5b31a] hover:brightness-110 text-[#180309] font-black text-xs uppercase tracking-wider px-3.5 xl:px-4.5 py-2.5 rounded-lg shadow-[0_0_20px_rgba(229,179,26,0.4)] hover:shadow-[0_0_30px_rgba(255,210,63,0.6)] transition-all flex items-center gap-2 cursor-pointer transform hover:scale-105 active:scale-95 flex-shrink-0"
               id="btn-header-fale-conosco"
             >
               <MessageCircle className="w-4 h-4 fill-[#180309]/30 flex-shrink-0" />
@@ -223,29 +223,29 @@ export const Header: React.FC = () => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#180309] border-b border-[#c5a059]/30 px-6 py-5 space-y-4 animate-in slide-in-from-top duration-200">
+        <div className="lg:hidden bg-[#180309] border-b border-[#e5b31a]/30 px-6 py-5 space-y-4 animate-in slide-in-from-top duration-200">
           <div className="flex flex-col space-y-3 text-base">
             <button
               onClick={() => scrollToSection('hero')}
-              className="text-left py-2 text-white hover:text-[#c5a059] border-b border-white/5"
+              className="text-left py-2 text-white hover:text-[#e5b31a] border-b border-white/5"
             >
               Início
             </button>
             <button
               onClick={() => scrollToSection('sobre')}
-              className="text-left py-2 text-slate-300 hover:text-[#c5a059] border-b border-white/5"
+              className="text-left py-2 text-slate-300 hover:text-[#e5b31a] border-b border-white/5"
             >
               O Escritório
             </button>
             <button
               onClick={() => scrollToSection('areas')}
-              className="text-left py-2 text-slate-300 hover:text-[#c5a059] border-b border-white/5"
+              className="text-left py-2 text-slate-300 hover:text-[#e5b31a] border-b border-white/5"
             >
               Áreas de Atuação
             </button>
             <button
               onClick={() => scrollToSection('equipe')}
-              className="text-left py-2 text-slate-300 hover:text-[#c5a059] border-b border-white/5"
+              className="text-left py-2 text-slate-300 hover:text-[#e5b31a] border-b border-white/5"
             >
               Nossa Equipe (10 Advogados)
             </button>
@@ -258,14 +258,14 @@ export const Header: React.FC = () => {
                   openAuthModal('client');
                 }
               }}
-              className="text-left py-2 text-[#e5c158] font-semibold flex items-center gap-2 border-b border-white/5"
+              className="text-left py-2 text-[#ffcb2f] font-semibold flex items-center gap-2 border-b border-white/5"
             >
               <Briefcase className="w-4 h-4" />
               Acompanhe seu Processo
             </button>
             <button
               onClick={() => scrollToSection('contato')}
-              className="text-left py-2 text-slate-300 hover:text-[#c5a059] border-b border-white/5"
+              className="text-left py-2 text-slate-300 hover:text-[#e5b31a] border-b border-white/5"
             >
               Contato
             </button>
@@ -277,7 +277,7 @@ export const Header: React.FC = () => {
                 setMobileMenuOpen(false);
                 handleWhatsAppClick();
               }}
-              className="w-full bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] font-bold py-3 rounded-md flex items-center justify-center gap-2 text-sm uppercase tracking-wider"
+              className="w-full bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] font-bold py-3 rounded-md flex items-center justify-center gap-2 text-sm uppercase tracking-wider"
             >
               <MessageCircle className="w-5 h-5" />
               Fale Conosco no WhatsApp
@@ -305,7 +305,7 @@ export const Header: React.FC = () => {
                       setMobileMenuOpen(false);
                       setActiveView(currentUser.role === 'admin' ? 'admin-panel' : 'client-area');
                     }}
-                    className="flex-1 bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] font-black py-2.5 rounded-lg text-xs flex items-center justify-center gap-2 shadow"
+                    className="flex-1 bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] font-black py-2.5 rounded-lg text-xs flex items-center justify-center gap-2 shadow"
                   >
                     <LayoutDashboard className="w-4 h-4" />
                     Abrir Meu Painel
@@ -327,9 +327,9 @@ export const Header: React.FC = () => {
                   setMobileMenuOpen(false);
                   openAuthModal('client');
                 }}
-                className="w-full bg-[#240710] hover:bg-[#3d0f1e] text-white border border-[#c5a059]/40 py-3 rounded-lg text-sm font-bold flex items-center justify-center gap-2 shadow-md"
+                className="w-full bg-[#240710] hover:bg-[#3d0f1e] text-white border border-[#e5b31a]/40 py-3 rounded-lg text-sm font-bold flex items-center justify-center gap-2 shadow-md"
               >
-                <LogIn className="w-4 h-4 text-[#c5a059]" />
+                <LogIn className="w-4 h-4 text-[#e5b31a]" />
                 <span>Portal do Cliente (Entrar / Criar Conta)</span>
               </button>
             )}

@@ -207,7 +207,7 @@ export const ClientArea: React.FC = () => {
     <div className="min-h-screen bg-slate-100/70 pb-20">
       
       {/* Top Header Banner */}
-      <div className="bg-[#180309] text-white border-b border-[#c5a059]/30 pt-10 pb-16 px-4 sm:px-8">
+      <div className="bg-[#180309] text-white border-b border-[#e5b31a]/30 pt-10 pb-16 px-4 sm:px-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div className="flex items-center gap-4">
             <UserAvatar
@@ -220,7 +220,7 @@ export const ClientArea: React.FC = () => {
             />
 
             <div>
-              <div className="inline-flex items-center gap-1.5 text-xs text-[#f6e088] font-bold uppercase tracking-wider mb-1">
+              <div className="inline-flex items-center gap-1.5 text-xs text-[#ffd23f] font-bold uppercase tracking-wider mb-1">
                 <ShieldCheck className="w-3.5 h-3.5" />
                 <span>Portal do Cliente | Ambiente Seguro</span>
               </div>
@@ -264,16 +264,16 @@ export const ClientArea: React.FC = () => {
             <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-md">
               <div className="flex items-center justify-between pb-3 mb-4 border-b border-slate-100">
                 <h3 className="font-serif-title text-base font-bold text-[#240710] flex items-center gap-2">
-                  <UserIcon className="w-4 h-4 text-[#c5a059]" />
+                  <UserIcon className="w-4 h-4 text-[#e5b31a]" />
                   Seus Dados Cadastrais
                 </h3>
 
                 <button
                   onClick={handleOpenEditProfile}
-                  className="inline-flex items-center gap-1 text-xs font-bold text-[#240710] hover:text-[#b38e42] bg-amber-50 hover:bg-amber-100/80 border border-[#c5a059]/40 px-2.5 py-1 rounded-lg transition-colors"
+                  className="inline-flex items-center gap-1 text-xs font-bold text-[#240710] hover:text-[#b8860b] bg-amber-50 hover:bg-amber-100/80 border border-[#e5b31a]/40 px-2.5 py-1 rounded-lg transition-colors"
                   title="Editar ou atualizar seus dados cadastrais"
                 >
-                  <Edit3 className="w-3.5 h-3.5 text-[#c5a059]" />
+                  <Edit3 className="w-3.5 h-3.5 text-[#e5b31a]" />
                   <span>Editar Dados</span>
                 </button>
               </div>
@@ -281,7 +281,7 @@ export const ClientArea: React.FC = () => {
               {/* Incomplete profile callout */}
               {isProfileIncomplete && (
                 <div className="mb-4 bg-amber-50/90 border border-amber-300 rounded-xl p-3 flex items-start gap-2.5">
-                  <AlertCircle className="w-4 h-4 text-[#b38e42] flex-shrink-0 mt-0.5" />
+                  <AlertCircle className="w-4 h-4 text-[#b8860b] flex-shrink-0 mt-0.5" />
                   <div className="text-xs">
                     <p className="font-bold text-amber-950">Cadastro Incompleto</p>
                     <p className="text-amber-900/80 text-[11px] mb-2">
@@ -289,7 +289,7 @@ export const ClientArea: React.FC = () => {
                     </p>
                     <button
                       onClick={handleOpenEditProfile}
-                      className="bg-[#c5a059] hover:bg-[#b38e42] text-[#180309] font-extrabold text-[11px] px-3 py-1 rounded-md transition-colors"
+                      className="bg-[#e5b31a] hover:bg-[#b8860b] text-[#180309] font-extrabold text-[11px] px-3 py-1 rounded-md transition-colors"
                     >
                       Cadastrar Dados Agora
                     </button>
@@ -344,7 +344,7 @@ export const ClientArea: React.FC = () => {
                   </span>
                   <button
                     onClick={handleOpenEditProfile}
-                    className="text-[#b38e42] hover:underline font-bold text-xs"
+                    className="text-[#b8860b] hover:underline font-bold text-xs"
                   >
                     Alterar Cadastro →
                   </button>
@@ -356,7 +356,7 @@ export const ClientArea: React.FC = () => {
             <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-md">
               <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
                 <h3 className="font-serif-title text-base font-bold text-[#240710] flex items-center gap-2">
-                  <Briefcase className="w-4 h-4 text-[#c5a059]" />
+                  <Briefcase className="w-4 h-4 text-[#e5b31a]" />
                   Seus Processos ({clientProcesses.length})
                 </h3>
               </div>
@@ -376,7 +376,7 @@ export const ClientArea: React.FC = () => {
                         onClick={() => setSelectedProcessId(proc.id)}
                         className={`p-4 rounded-xl border cursor-pointer transition-all ${
                           isSelected
-                            ? 'bg-amber-50/50 border-[#c5a059] shadow-sm ring-1 ring-[#c5a059]/40'
+                            ? 'bg-amber-50/50 border-[#e5b31a] shadow-sm ring-1 ring-[#e5b31a]/40'
                             : 'bg-slate-50 hover:bg-slate-100/80 border-slate-200'
                         }`}
                       >
@@ -399,7 +399,7 @@ export const ClientArea: React.FC = () => {
 
                         <div className="flex items-center justify-between text-[11px] text-slate-500">
                           <span>{proc.court}</span>
-                          <span className="font-medium text-[#b38e42]">Ver detalhes →</span>
+                          <span className="font-medium text-[#b8860b]">Ver detalhes →</span>
                         </div>
                       </div>
                     );
@@ -409,9 +409,9 @@ export const ClientArea: React.FC = () => {
             </div>
 
             {/* Quick Contact with Office Card */}
-            <div className="bg-gradient-to-br from-[#180309] to-[#3d0f1e] rounded-2xl p-6 text-white shadow-md border border-[#c5a059]/30">
-              <h4 className="font-serif-title text-base font-bold text-[#f6e088] mb-2 flex items-center gap-2">
-                <MessageCircle className="w-4 h-4 text-[#c5a059]" />
+            <div className="bg-gradient-to-br from-[#180309] to-[#3d0f1e] rounded-2xl p-6 text-white shadow-md border border-[#e5b31a]/30">
+              <h4 className="font-serif-title text-base font-bold text-[#ffd23f] mb-2 flex items-center gap-2">
+                <MessageCircle className="w-4 h-4 text-[#e5b31a]" />
                 Dúvidas sobre o andamento?
               </h4>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
@@ -420,7 +420,7 @@ export const ClientArea: React.FC = () => {
               {activeProcess && (
                 <button
                   onClick={() => handleContactLawyer(activeProcess)}
-                  className="w-full bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] font-bold text-xs uppercase tracking-wider py-3 px-4 rounded-lg transition-colors flex items-center justify-center gap-2 shadow-md"
+                  className="w-full bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] font-bold text-xs uppercase tracking-wider py-3 px-4 rounded-lg transition-colors flex items-center justify-center gap-2 shadow-md"
                 >
                   <MessageCircle className="w-4 h-4 fill-[#180309]/20" />
                   <span>Falar com {activeProcess.lawyerName.split(' ')[0]}</span>
@@ -439,7 +439,7 @@ export const ClientArea: React.FC = () => {
                 <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-md">
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-4 pb-4 border-b border-slate-100">
                     <div>
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#c5a059]">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#e5b31a]">
                         Processo Selecionado
                       </span>
                       <h2 className="font-serif-title text-xl sm:text-2xl font-bold text-[#240710]">
@@ -497,7 +497,7 @@ export const ClientArea: React.FC = () => {
                   {/* Latest Lawyer General Note */}
                   {activeProcess.notes && (
                     <div className="bg-amber-50/80 border border-amber-200 rounded-xl p-4 flex items-start gap-3">
-                      <Scale className="w-5 h-5 text-[#b38e42] flex-shrink-0 mt-0.5" />
+                      <Scale className="w-5 h-5 text-[#b8860b] flex-shrink-0 mt-0.5" />
                       <div>
                         <span className="text-xs font-bold uppercase text-amber-900 block mb-0.5">
                           Instruções &amp; Último Parecer do Escritório:
@@ -515,7 +515,7 @@ export const ClientArea: React.FC = () => {
               </>
             ) : (
               <div className="bg-white rounded-2xl p-8 sm:p-12 text-center border border-slate-200 shadow-md">
-                <div className="w-16 h-16 bg-amber-50 text-[#b38e42] border border-[#c5a059]/40 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-sm">
+                <div className="w-16 h-16 bg-amber-50 text-[#b8860b] border border-[#e5b31a]/40 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-sm">
                   <ShieldCheck className="w-8 h-8" />
                 </div>
                 <h3 className="font-serif-title text-xl sm:text-2xl font-bold text-[#240710] mb-2">
@@ -530,7 +530,7 @@ export const ClientArea: React.FC = () => {
                       const msg = encodeURIComponent(`Olá! Acabei de criar minha conta no Portal do Cliente (${currentUser.name}) e gostaria de verificar o cadastro do meu processo.`);
                       window.open(`https://wa.me/${officeSettings.whatsapp}?text=${msg}`, '_blank');
                     }}
-                    className="bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] font-bold text-xs uppercase tracking-wider px-5 py-3 rounded-xl transition-all shadow-md flex items-center gap-2"
+                    className="bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] font-bold text-xs uppercase tracking-wider px-5 py-3 rounded-xl transition-all shadow-md flex items-center gap-2"
                   >
                     <MessageCircle className="w-4 h-4 fill-[#180309]/20" />
                     <span>Vincular Meu Processo no WhatsApp</span>
@@ -555,7 +555,7 @@ export const ClientArea: React.FC = () => {
       {/* MODAL: Editar / Cadastrar Dados do Usuário */}
       {isEditProfileOpen && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative max-h-[90vh] overflow-y-auto">
+          <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative max-h-[90vh] overflow-y-auto">
             <button
               onClick={() => setIsEditProfileOpen(false)}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700"
@@ -564,7 +564,7 @@ export const ClientArea: React.FC = () => {
             </button>
 
             <div className="flex items-center gap-3 mb-4 pb-3 border-b border-slate-100">
-              <div className="w-10 h-10 rounded-xl bg-amber-50 border border-[#c5a059]/30 flex items-center justify-center text-[#c5a059]">
+              <div className="w-10 h-10 rounded-xl bg-amber-50 border border-[#e5b31a]/30 flex items-center justify-center text-[#e5b31a]">
                 <Edit3 className="w-5 h-5" />
               </div>
               <div>
@@ -638,7 +638,7 @@ export const ClientArea: React.FC = () => {
                           <span>Otimizando...</span>
                         ) : (
                           <>
-                            <Upload className="w-3.5 h-3.5 text-[#f6e088]" />
+                            <Upload className="w-3.5 h-3.5 text-[#ffd23f]" />
                             <span>Enviar Foto</span>
                           </>
                         )}
@@ -664,7 +664,7 @@ export const ClientArea: React.FC = () => {
                         value={profileForm.avatar}
                         onChange={(e) => setProfileForm(prev => ({ ...prev, avatar: e.target.value }))}
                         placeholder="Ou cole o link de uma imagem (URL)..."
-                        className="w-full bg-white border border-slate-300 rounded-lg py-1.5 px-3 text-[11px] text-slate-700 focus:border-[#c5a059] focus:outline-none"
+                        className="w-full bg-white border border-slate-300 rounded-lg py-1.5 px-3 text-[11px] text-slate-700 focus:border-[#e5b31a] focus:outline-none"
                       />
                     </div>
                     <p className="text-[10px] text-slate-500">
@@ -684,7 +684,7 @@ export const ClientArea: React.FC = () => {
                   value={profileForm.name}
                   onChange={(e) => setProfileForm({ ...profileForm, name: e.target.value })}
                   placeholder="Seu nome completo"
-                  className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#c5a059] focus:outline-none"
+                  className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#e5b31a] focus:outline-none"
                 />
               </div>
 
@@ -701,7 +701,7 @@ export const ClientArea: React.FC = () => {
                     onChange={(e) => setProfileForm({ ...profileForm, cpf: formatCPF(e.target.value) })}
                     placeholder="000.000.000-00"
                     maxLength={14}
-                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-mono font-semibold text-slate-800 focus:bg-white focus:border-[#c5a059] focus:outline-none"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-mono font-semibold text-slate-800 focus:bg-white focus:border-[#e5b31a] focus:outline-none"
                   />
                   <span className="text-[10px] text-slate-400 mt-1 block">
                     Usado para vincular seus processos trabalhistas
@@ -720,7 +720,7 @@ export const ClientArea: React.FC = () => {
                     onChange={(e) => setProfileForm({ ...profileForm, phone: formatPhone(e.target.value) })}
                     placeholder="(11) 98765-4321"
                     maxLength={15}
-                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#c5a059] focus:outline-none"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#e5b31a] focus:outline-none"
                   />
                   <span className="text-[10px] text-slate-400 mt-1 block">
                     Para avisos de audiências e intimações
@@ -738,7 +738,7 @@ export const ClientArea: React.FC = () => {
                   value={profileForm.email}
                   onChange={(e) => setProfileForm({ ...profileForm, email: e.target.value })}
                   placeholder="seuemail@gmail.com"
-                  className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#c5a059] focus:outline-none"
+                  className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#e5b31a] focus:outline-none"
                 />
               </div>
 
@@ -753,7 +753,7 @@ export const ClientArea: React.FC = () => {
                     value={profileForm.profession}
                     onChange={(e) => setProfileForm({ ...profileForm, profession: e.target.value })}
                     placeholder="Ex: Motorista, Operador, Analista"
-                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#c5a059] focus:outline-none"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#e5b31a] focus:outline-none"
                   />
                 </div>
 
@@ -767,7 +767,7 @@ export const ClientArea: React.FC = () => {
                     value={profileForm.companyName}
                     onChange={(e) => setProfileForm({ ...profileForm, companyName: e.target.value })}
                     placeholder="Nome da empresa do processo"
-                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#c5a059] focus:outline-none"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#e5b31a] focus:outline-none"
                   />
                 </div>
               </div>
@@ -781,7 +781,7 @@ export const ClientArea: React.FC = () => {
                   value={profileForm.address}
                   onChange={(e) => setProfileForm({ ...profileForm, address: e.target.value })}
                   placeholder="Rua, número, complemento, bairro"
-                  className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#c5a059] focus:outline-none"
+                  className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#e5b31a] focus:outline-none"
                 />
               </div>
 
@@ -795,7 +795,7 @@ export const ClientArea: React.FC = () => {
                     value={profileForm.city}
                     onChange={(e) => setProfileForm({ ...profileForm, city: e.target.value })}
                     placeholder="Ex: São Paulo"
-                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#c5a059] focus:outline-none"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#e5b31a] focus:outline-none"
                   />
                 </div>
 
@@ -809,7 +809,7 @@ export const ClientArea: React.FC = () => {
                     onChange={(e) => setProfileForm({ ...profileForm, state: e.target.value.toUpperCase() })}
                     placeholder="Ex: SP"
                     maxLength={2}
-                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#c5a059] focus:outline-none uppercase"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-lg p-2.5 text-xs font-medium text-slate-800 focus:bg-white focus:border-[#e5b31a] focus:outline-none uppercase"
                   />
                 </div>
               </div>
@@ -832,7 +832,7 @@ export const ClientArea: React.FC = () => {
                     <span>Salvando...</span>
                   ) : (
                     <>
-                      <Save className="w-3.5 h-3.5 text-[#c5a059]" />
+                      <Save className="w-3.5 h-3.5 text-[#e5b31a]" />
                       <span>Salvar Dados Cadastrais</span>
                     </>
                   )}

@@ -125,7 +125,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
       return (
         <>
           {parts[0].trim()}{' '}
-          <span className="text-[#c5a059] font-normal">&amp;</span>{' '}
+          <span className="text-[#e5b31a] font-normal">&amp;</span>{' '}
           {parts.slice(1).join('&').trim()}
         </>
       );
@@ -135,7 +135,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
       return (
         <>
           {parts[0].trim()}{' '}
-          <span className="text-[#c5a059] font-normal">&amp;</span>{' '}
+          <span className="text-[#e5b31a] font-normal">&amp;</span>{' '}
           {parts.slice(1).join(' e ').trim()}
         </>
       );
@@ -161,20 +161,20 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   // Color theme classes for emblem container
   const getEmblemThemeClass = (isLightBg: boolean) => {
     if (shape === 'minimal') {
-      return 'text-[#c5a059]';
+      return 'text-[#e5b31a]';
     }
     switch (colorTheme) {
       case 'silver':
         return 'bg-gradient-to-br from-slate-800 to-slate-900 border border-slate-400/50 text-slate-200 shadow-md';
       case 'blue':
-        return 'bg-gradient-to-br from-[#180309] to-[#3d0f1e] border border-[#c5a059]/50 text-[#f6e088] shadow-md';
+        return 'bg-gradient-to-br from-[#180309] to-[#3d0f1e] border border-[#e5b31a]/50 text-[#ffd23f] shadow-md';
       case 'emerald':
         return 'bg-gradient-to-br from-[#062c1d] to-[#180309] border border-emerald-500/50 text-emerald-300 shadow-md';
       case 'crimson':
         return 'bg-gradient-to-br from-[#3b0d11] to-[#180309] border border-red-500/50 text-red-300 shadow-md';
       case 'gold':
       default:
-        return 'bg-gradient-to-br from-[#180309] via-[#240710] to-[#3d0f1e] border border-[#c5a059]/70 text-[#f6e088] shadow-md';
+        return 'bg-gradient-to-br from-[#180309] via-[#240710] to-[#3d0f1e] border border-[#e5b31a]/70 text-[#ffd23f] shadow-md';
     }
   };
 
@@ -237,16 +237,16 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   const getBackdropClass = () => {
     switch (backdrop) {
       case 'white-card':
-        return 'bg-white p-2.5 sm:p-3 rounded-2xl border-2 border-[#c5a059] shadow-[0_0_30px_rgba(255,255,255,0.4),0_0_20px_rgba(197,160,89,0.4)] group-hover:shadow-[0_0_40px_rgba(197,160,89,0.7)] ring-2 ring-[#c5a059]/40';
+        return 'bg-white p-2.5 sm:p-3 rounded-2xl border-2 border-[#e5b31a] shadow-[0_0_30px_rgba(255,255,255,0.4),0_0_20px_rgba(229,179,26,0.4)] group-hover:shadow-[0_0_40px_rgba(229,179,26,0.7)] ring-2 ring-[#e5b31a]/40';
       case 'glass-luxury':
-        return 'bg-white/20 backdrop-blur-md p-2 sm:p-2.5 rounded-2xl border-2 border-white/40 shadow-xl group-hover:border-[#c5a059]';
+        return 'bg-white/20 backdrop-blur-md p-2 sm:p-2.5 rounded-2xl border-2 border-white/40 shadow-xl group-hover:border-[#e5b31a]';
       case 'transparent':
         return 'bg-transparent p-0 border-0 shadow-none';
       case 'gold-halo':
       default:
-        return `bg-gradient-to-br from-[#180309] via-[#240710] to-[#3d0f1e] p-2.5 sm:p-3 rounded-2xl border-2 border-[#c5a059] ${
-          hasGlow ? 'shadow-[0_0_35px_rgba(197,160,89,0.55)] group-hover:shadow-[0_0_50px_rgba(246,224,136,0.85)]' : 'shadow-xl'
-        } group-hover:border-[#f6e088] ring-1 ring-[#c5a059]/50`;
+        return `bg-gradient-to-br from-[#180309] via-[#240710] to-[#3d0f1e] p-2.5 sm:p-3 rounded-2xl border-2 border-[#e5b31a] ${
+          hasGlow ? 'shadow-[0_0_35px_rgba(229,179,26,0.55)] group-hover:shadow-[0_0_50px_rgba(255,210,63,0.85)]' : 'shadow-xl'
+        } group-hover:border-[#ffd23f] ring-1 ring-[#e5b31a]/50`;
     }
   };
 
@@ -324,7 +324,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
               </span>
               {logoSubtext && (
                 <span className={`text-[10px] sm:text-[11px] tracking-[0.2em] uppercase font-extrabold mt-0.5 ${
-                  isLightMode ? 'text-slate-600' : 'text-[#f6e088] drop-shadow'
+                  isLightMode ? 'text-slate-600' : 'text-[#ffd23f] drop-shadow'
                 }`}>
                   {logoSubtext}
                 </span>
@@ -336,8 +336,8 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
         /* 2. Vector Emblem + Typography Mode */
         <div className="flex items-center gap-3 sm:gap-3.5">
           <div
-            className={`flex items-center justify-center flex-shrink-0 transition-all duration-300 group-hover:scale-105 ring-2 ring-[#c5a059]/60 group-hover:ring-[#f6e088] ${
-              hasGlow ? 'shadow-[0_0_30px_rgba(197,160,89,0.4)] group-hover:shadow-[0_0_40px_rgba(197,160,89,0.65)]' : ''
+            className={`flex items-center justify-center flex-shrink-0 transition-all duration-300 group-hover:scale-105 ring-2 ring-[#e5b31a]/60 group-hover:ring-[#ffd23f] ${
+              hasGlow ? 'shadow-[0_0_30px_rgba(229,179,26,0.4)] group-hover:shadow-[0_0_40px_rgba(229,179,26,0.65)]' : ''
             } ${getEmblemContainerSize()} ${getShapeClass()} ${getEmblemThemeClass(
               isLightMode
             )}`}
@@ -364,7 +364,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
               {showSubtext && logoSubtext && (
                 <span
                   className={`text-[10px] sm:text-[11px] tracking-[0.2em] uppercase font-extrabold mt-0.5 ${
-                    isLightMode ? 'text-slate-600' : 'text-[#f6e088] drop-shadow'
+                    isLightMode ? 'text-slate-600' : 'text-[#ffd23f] drop-shadow'
                   }`}
                 >
                   {logoSubtext}

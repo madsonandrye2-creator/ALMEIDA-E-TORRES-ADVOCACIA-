@@ -58,16 +58,16 @@ export const Hero: React.FC = () => {
   const visibleLawyers = lawyers.slice(0, 4);
 
   return (
-    <section id="hero" className="relative bg-gradient-to-b from-[#180309] via-[#240710] to-[#1d040c] text-white pt-10 pb-20 md:pt-16 md:pb-28 overflow-hidden border-b border-[#c5a059]/30">
+    <section id="hero" className="relative bg-gradient-to-b from-[#180309] via-[#240710] to-[#1d040c] text-white pt-10 pb-20 md:pt-16 md:pb-28 overflow-hidden border-b border-[#e5b31a]/30">
       
       {/* Radiant Luxury Ambient Lighting & Sunburst Halos */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[radial-gradient(ellipse_at_center,rgba(212,175,55,0.22)_0%,rgba(36,7,16,0.5)_50%,transparent_75%)] pointer-events-none blur-2xl" />
-      <div className="absolute top-20 right-[-100px] w-[450px] h-[450px] bg-[#c5a059]/15 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[radial-gradient(ellipse_at_center,rgba(247,197,43,0.22)_0%,rgba(36,7,16,0.5)_50%,transparent_75%)] pointer-events-none blur-2xl" />
+      <div className="absolute top-20 right-[-100px] w-[450px] h-[450px] bg-[#e5b31a]/15 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-10 left-[-100px] w-[500px] h-[500px] bg-[#7e1735]/20 rounded-full blur-3xl pointer-events-none" />
       
       {/* Refined Geometric Pattern Overlay */}
       <div 
-        className="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#f6e088_1px,transparent_1px)] [background-size:28px_28px]" 
+        className="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#ffd23f_1px,transparent_1px)] [background-size:28px_28px]" 
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
@@ -83,7 +83,7 @@ export const Hero: React.FC = () => {
           <button
             type="button"
             onClick={() => scrollToSection('equipe')}
-            className="inline-flex flex-wrap items-center justify-center gap-3 bg-[#180309]/90 hover:bg-[#280814] border border-[#c5a059]/50 hover:border-[#f6e088] px-4 py-2 rounded-full mb-6 shadow-[0_0_25px_rgba(197,160,89,0.25)] hover:shadow-[0_0_35px_rgba(246,224,136,0.4)] backdrop-blur-md transition-all cursor-pointer group"
+            className="inline-flex flex-wrap items-center justify-center gap-3 bg-[#180309]/90 hover:bg-[#280814] border border-[#e5b31a]/50 hover:border-[#ffd23f] px-4 py-2 rounded-full mb-6 shadow-[0_0_25px_rgba(229,179,26,0.25)] hover:shadow-[0_0_35px_rgba(255,210,63,0.4)] backdrop-blur-md transition-all cursor-pointer group"
             title="Conheça nosso corpo jurídico completo"
           >
             
@@ -94,11 +94,11 @@ export const Hero: React.FC = () => {
                   key={law.id}
                   src={law.avatarUrl}
                   alt={law.name}
-                  className="w-7 h-7 rounded-full object-cover border-2 border-[#c5a059] shadow-sm group-hover:scale-105 transition-transform"
+                  className="w-7 h-7 rounded-full object-cover border-2 border-[#e5b31a] shadow-sm group-hover:scale-105 transition-transform"
                   referrerPolicy="no-referrer"
                 />
               ))}
-              <div className="w-7 h-7 rounded-full bg-[#c5a059] text-[#180309] font-black text-[10px] flex items-center justify-center border-2 border-[#180309] shadow-sm">
+              <div className="w-7 h-7 rounded-full bg-[#e5b31a] text-[#180309] font-black text-[10px] flex items-center justify-center border-2 border-[#180309] shadow-sm">
                 +6
               </div>
             </div>
@@ -109,7 +109,7 @@ export const Hero: React.FC = () => {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
               </span>
-              <span className="text-xs font-extrabold text-[#f6e088] uppercase tracking-wider group-hover:underline decoration-[#f6e088]">
+              <span className="text-xs font-extrabold text-[#ffd23f] uppercase tracking-wider group-hover:underline decoration-[#ffd23f]">
                 {officeSettings.heroBadge || 'Corpo Jurídico com 10 Advogados Online'}
               </span>
             </div>
@@ -122,7 +122,7 @@ export const Hero: React.FC = () => {
             ) : (
               <>
                 EXPERIÊNCIA, COMPROMISSO E{' '}
-                <span className="bg-gradient-to-r from-[#f6e088] via-[#e6ca65] to-[#f6e088] bg-clip-text text-transparent underline decoration-[#c5a059]/60 underline-offset-8 drop-shadow-[0_0_25px_rgba(197,160,89,0.4)]">
+                <span className="bg-gradient-to-r from-[#ffd23f] via-[#ffcb2f] to-[#ffd23f] bg-clip-text text-transparent underline decoration-[#e5b31a]/60 underline-offset-8 drop-shadow-[0_0_25px_rgba(229,179,26,0.4)]">
                   SEGURANÇA NA DEFESA
                 </span>{' '}
                 DOS SEUS DIREITOS.
@@ -140,7 +140,7 @@ export const Hero: React.FC = () => {
             <button
               onClick={handleWhatsApp}
               id="btn-hero-fale-conosco"
-              className="w-full sm:w-auto bg-gradient-to-r from-[#c5a059] via-[#f6e088] to-[#b38e42] hover:brightness-110 text-[#180309] font-black text-sm uppercase tracking-wider px-8 py-4 rounded-xl shadow-[0_0_35px_rgba(197,160,89,0.45)] hover:shadow-[0_0_50px_rgba(246,224,136,0.75)] transition-all flex items-center justify-center gap-3 cursor-pointer transform hover:scale-[1.03] active:scale-[0.98]"
+              className="w-full sm:w-auto bg-gradient-to-r from-[#e5b31a] via-[#ffd23f] to-[#b8860b] hover:brightness-110 text-[#180309] font-black text-sm uppercase tracking-wider px-8 py-4 rounded-xl shadow-[0_0_35px_rgba(229,179,26,0.45)] hover:shadow-[0_0_50px_rgba(255,210,63,0.75)] transition-all flex items-center justify-center gap-3 cursor-pointer transform hover:scale-[1.03] active:scale-[0.98]"
             >
               <MessageCircle className="w-5 h-5 fill-[#180309]/30" />
               <span>Fale Conosco no WhatsApp</span>
@@ -149,23 +149,23 @@ export const Hero: React.FC = () => {
             <button
               onClick={handleProcessTracking}
               id="btn-hero-acompanhe-processo"
-              className="w-full sm:w-auto bg-[#240710]/90 hover:bg-[#3d0f1e] text-white border-2 border-[#c5a059] hover:border-[#f6e088] font-bold text-sm uppercase tracking-wider px-7 py-4 rounded-xl shadow-[0_0_20px_rgba(197,160,89,0.2)] hover:shadow-[0_0_30px_rgba(197,160,89,0.4)] transition-all flex items-center justify-center gap-2.5 cursor-pointer transform hover:scale-[1.03] active:scale-[0.98]"
+              className="w-full sm:w-auto bg-[#240710]/90 hover:bg-[#3d0f1e] text-white border-2 border-[#e5b31a] hover:border-[#ffd23f] font-bold text-sm uppercase tracking-wider px-7 py-4 rounded-xl shadow-[0_0_20px_rgba(229,179,26,0.2)] hover:shadow-[0_0_30px_rgba(229,179,26,0.4)] transition-all flex items-center justify-center gap-2.5 cursor-pointer transform hover:scale-[1.03] active:scale-[0.98]"
             >
-              <FileText className="w-5 h-5 text-[#f6e088]" />
+              <FileText className="w-5 h-5 text-[#ffd23f]" />
               <span>Acompanhe seu Processo</span>
-              <ArrowRight className="w-4 h-4 text-[#f6e088]" />
+              <ArrowRight className="w-4 h-4 text-[#ffd23f]" />
             </button>
           </div>
 
           {/* Quick Process Search Card - Glowing Golden Frame */}
-          <div className="bg-gradient-to-b from-[#240710]/95 via-[#180309]/95 to-[#240710]/95 border-2 border-[#c5a059]/60 hover:border-[#c5a059] rounded-2xl p-5 sm:p-6 max-w-xl mx-auto shadow-[0_15px_45px_rgba(0,0,0,0.7),0_0_30px_rgba(197,160,89,0.2)] backdrop-blur-md transition-all">
+          <div className="bg-gradient-to-b from-[#240710]/95 via-[#180309]/95 to-[#240710]/95 border-2 border-[#e5b31a]/60 hover:border-[#e5b31a] rounded-2xl p-5 sm:p-6 max-w-xl mx-auto shadow-[0_15px_45px_rgba(0,0,0,0.7),0_0_30px_rgba(229,179,26,0.2)] backdrop-blur-md transition-all">
             <div className="flex items-center justify-between text-xs text-slate-200 mb-3 px-1">
-              <span className="font-bold text-[#f6e088] flex items-center gap-1.5 text-sm">
-                <Search className="w-4 h-4 text-[#c5a059]" />
+              <span className="font-bold text-[#ffd23f] flex items-center gap-1.5 text-sm">
+                <Search className="w-4 h-4 text-[#e5b31a]" />
                 Consulta Rápida do Processo
               </span>
               <span className="text-slate-300 font-semibold flex items-center gap-1 bg-white/5 px-2.5 py-1 rounded-full border border-white/10">
-                <Lock className="w-3 h-3 text-[#c5a059]" />
+                <Lock className="w-3 h-3 text-[#e5b31a]" />
                 Área Segura do Cliente
               </span>
             </div>
@@ -176,11 +176,11 @@ export const Hero: React.FC = () => {
                 value={quickQuery}
                 onChange={(e) => setQuickQuery(e.target.value)}
                 placeholder="Digite seu CPF ou Nº do Processo..."
-                className="flex-1 bg-[#180309] border-2 border-white/15 focus:border-[#f6e088] rounded-xl px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:outline-none transition-colors shadow-inner"
+                className="flex-1 bg-[#180309] border-2 border-white/15 focus:border-[#ffd23f] rounded-xl px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:outline-none transition-colors shadow-inner"
               />
               <button
                 type="submit"
-                className="bg-gradient-to-r from-[#c5a059] to-[#d4af37] hover:brightness-110 text-[#180309] font-black text-xs uppercase tracking-wider px-6 py-3 rounded-xl flex items-center justify-center gap-2 transition-all shadow-md cursor-pointer hover:scale-[1.02] active:scale-[0.98]"
+                className="bg-gradient-to-r from-[#e5b31a] to-[#f7c52b] hover:brightness-110 text-[#180309] font-black text-xs uppercase tracking-wider px-6 py-3 rounded-xl flex items-center justify-center gap-2 transition-all shadow-md cursor-pointer hover:scale-[1.02] active:scale-[0.98]"
               >
                 <span>Consultar</span>
                 <ArrowRight className="w-4 h-4" />
@@ -194,26 +194,26 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Trust Badges Strip - Interactive Hyperlinks */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-8 border-t border-[#c5a059]/20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-8 border-t border-[#e5b31a]/20">
           
           {/* Unit 1: Sigilo & Privacidade (Conforme LGPD) -> Abre Política de Privacidade & LGPD */}
           <button
             type="button"
             onClick={() => setIsPrivacyModalOpen(true)}
             id="badge-link-lgpd"
-            className="w-full text-left bg-[#240710]/90 hover:bg-[#340b17] border border-[#c5a059]/35 hover:border-[#f6e088] rounded-xl p-4 flex items-center justify-between gap-3 shadow-lg hover:shadow-[0_0_25px_rgba(197,160,89,0.35)] hover:-translate-y-1 transition-all duration-200 group cursor-pointer"
+            className="w-full text-left bg-[#240710]/90 hover:bg-[#340b17] border border-[#e5b31a]/35 hover:border-[#ffd23f] rounded-xl p-4 flex items-center justify-between gap-3 shadow-lg hover:shadow-[0_0_25px_rgba(229,179,26,0.35)] hover:-translate-y-1 transition-all duration-200 group cursor-pointer"
             title="Clique para ler a Política de Sigilo, Proteção de Dados e LGPD"
           >
             <div className="flex items-center gap-3.5 min-w-0">
-              <div className="w-11 h-11 rounded-lg bg-[#c5a059]/15 border border-[#c5a059]/50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-[#c5a059] group-hover:text-[#180309] text-[#f6e088] transition-all">
+              <div className="w-11 h-11 rounded-lg bg-[#e5b31a]/15 border border-[#e5b31a]/50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-[#e5b31a] group-hover:text-[#180309] text-[#ffd23f] transition-all">
                 <ShieldCheck className="w-5 h-5" />
               </div>
               <div className="truncate">
                 <p className="text-xs text-slate-400 font-medium group-hover:text-slate-300 transition-colors">Sigilo &amp; Privacidade</p>
-                <p className="text-sm font-bold text-white group-hover:text-[#f6e088] transition-colors truncate">Conforme LGPD</p>
+                <p className="text-sm font-bold text-white group-hover:text-[#ffd23f] transition-colors truncate">Conforme LGPD</p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-[#c5a059]/60 group-hover:text-[#f6e088] group-hover:translate-x-0.5 transition-all flex-shrink-0" />
+            <ChevronRight className="w-4 h-4 text-[#e5b31a]/60 group-hover:text-[#ffd23f] group-hover:translate-x-0.5 transition-all flex-shrink-0" />
           </button>
 
           {/* Unit 2: Corpo Jurídico (10 Advogados) -> Vai para a seção da Equipe */}
@@ -221,19 +221,19 @@ export const Hero: React.FC = () => {
             type="button"
             onClick={() => scrollToSection('equipe')}
             id="badge-link-equipe"
-            className="w-full text-left bg-[#240710]/90 hover:bg-[#340b17] border border-[#c5a059]/35 hover:border-[#f6e088] rounded-xl p-4 flex items-center justify-between gap-3 shadow-lg hover:shadow-[0_0_25px_rgba(197,160,89,0.35)] hover:-translate-y-1 transition-all duration-200 group cursor-pointer"
+            className="w-full text-left bg-[#240710]/90 hover:bg-[#340b17] border border-[#e5b31a]/35 hover:border-[#ffd23f] rounded-xl p-4 flex items-center justify-between gap-3 shadow-lg hover:shadow-[0_0_25px_rgba(229,179,26,0.35)] hover:-translate-y-1 transition-all duration-200 group cursor-pointer"
             title="Clique para conhecer os 10 advogados do Corpo Jurídico"
           >
             <div className="flex items-center gap-3.5 min-w-0">
-              <div className="w-11 h-11 rounded-lg bg-[#c5a059]/15 border border-[#c5a059]/50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-[#c5a059] group-hover:text-[#180309] text-[#f6e088] transition-all">
+              <div className="w-11 h-11 rounded-lg bg-[#e5b31a]/15 border border-[#e5b31a]/50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-[#e5b31a] group-hover:text-[#180309] text-[#ffd23f] transition-all">
                 <Users className="w-5 h-5" />
               </div>
               <div className="truncate">
                 <p className="text-xs text-slate-400 font-medium group-hover:text-slate-300 transition-colors">Corpo Jurídico</p>
-                <p className="text-sm font-bold text-white group-hover:text-[#f6e088] transition-colors truncate">10 Advogados</p>
+                <p className="text-sm font-bold text-white group-hover:text-[#ffd23f] transition-colors truncate">10 Advogados</p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-[#c5a059]/60 group-hover:text-[#f6e088] group-hover:translate-x-0.5 transition-all flex-shrink-0" />
+            <ChevronRight className="w-4 h-4 text-[#e5b31a]/60 group-hover:text-[#ffd23f] group-hover:translate-x-0.5 transition-all flex-shrink-0" />
           </button>
 
           {/* Unit 3: Foco Exclusivo (Direito Trabalhista) -> Vai para Áreas de Atuação */}
@@ -241,19 +241,19 @@ export const Hero: React.FC = () => {
             type="button"
             onClick={() => scrollToSection('areas')}
             id="badge-link-areas"
-            className="w-full text-left bg-[#240710]/90 hover:bg-[#340b17] border border-[#c5a059]/35 hover:border-[#f6e088] rounded-xl p-4 flex items-center justify-between gap-3 shadow-lg hover:shadow-[0_0_25px_rgba(197,160,89,0.35)] hover:-translate-y-1 transition-all duration-200 group cursor-pointer"
+            className="w-full text-left bg-[#240710]/90 hover:bg-[#340b17] border border-[#e5b31a]/35 hover:border-[#ffd23f] rounded-xl p-4 flex items-center justify-between gap-3 shadow-lg hover:shadow-[0_0_25px_rgba(229,179,26,0.35)] hover:-translate-y-1 transition-all duration-200 group cursor-pointer"
             title="Clique para ver as Especialidades em Direito Trabalhista"
           >
             <div className="flex items-center gap-3.5 min-w-0">
-              <div className="w-11 h-11 rounded-lg bg-[#c5a059]/15 border border-[#c5a059]/50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-[#c5a059] group-hover:text-[#180309] text-[#f6e088] transition-all">
+              <div className="w-11 h-11 rounded-lg bg-[#e5b31a]/15 border border-[#e5b31a]/50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-[#e5b31a] group-hover:text-[#180309] text-[#ffd23f] transition-all">
                 <Award className="w-5 h-5" />
               </div>
               <div className="truncate">
                 <p className="text-xs text-slate-400 font-medium group-hover:text-slate-300 transition-colors">Foco Exclusivo</p>
-                <p className="text-sm font-bold text-white group-hover:text-[#f6e088] transition-colors truncate">Direito Trabalhista</p>
+                <p className="text-sm font-bold text-white group-hover:text-[#ffd23f] transition-colors truncate">Direito Trabalhista</p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-[#c5a059]/60 group-hover:text-[#f6e088] group-hover:translate-x-0.5 transition-all flex-shrink-0" />
+            <ChevronRight className="w-4 h-4 text-[#e5b31a]/60 group-hover:text-[#ffd23f] group-hover:translate-x-0.5 transition-all flex-shrink-0" />
           </button>
 
           {/* Unit 4: Portal Online (Linha do Tempo 24h) -> Abre Portal do Cliente / Linha do Tempo */}
@@ -261,19 +261,19 @@ export const Hero: React.FC = () => {
             type="button"
             onClick={handleProcessTracking}
             id="badge-link-portal"
-            className="w-full text-left bg-[#240710]/90 hover:bg-[#340b17] border border-[#c5a059]/35 hover:border-[#f6e088] rounded-xl p-4 flex items-center justify-between gap-3 shadow-lg hover:shadow-[0_0_25px_rgba(197,160,89,0.35)] hover:-translate-y-1 transition-all duration-200 group cursor-pointer"
+            className="w-full text-left bg-[#240710]/90 hover:bg-[#340b17] border border-[#e5b31a]/35 hover:border-[#ffd23f] rounded-xl p-4 flex items-center justify-between gap-3 shadow-lg hover:shadow-[0_0_25px_rgba(229,179,26,0.35)] hover:-translate-y-1 transition-all duration-200 group cursor-pointer"
             title="Clique para acessar a Linha do Tempo do seu Processo 24h"
           >
             <div className="flex items-center gap-3.5 min-w-0">
-              <div className="w-11 h-11 rounded-lg bg-[#c5a059]/15 border border-[#c5a059]/50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-[#c5a059] group-hover:text-[#180309] text-[#f6e088] transition-all">
+              <div className="w-11 h-11 rounded-lg bg-[#e5b31a]/15 border border-[#e5b31a]/50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-[#e5b31a] group-hover:text-[#180309] text-[#ffd23f] transition-all">
                 <FileText className="w-5 h-5" />
               </div>
               <div className="truncate">
                 <p className="text-xs text-slate-400 font-medium group-hover:text-slate-300 transition-colors">Portal Online</p>
-                <p className="text-sm font-bold text-white group-hover:text-[#f6e088] transition-colors truncate">Linha do Tempo 24h</p>
+                <p className="text-sm font-bold text-white group-hover:text-[#ffd23f] transition-colors truncate">Linha do Tempo 24h</p>
               </div>
             </div>
-            <ChevronRight className="w-4 h-4 text-[#c5a059]/60 group-hover:text-[#f6e088] group-hover:translate-x-0.5 transition-all flex-shrink-0" />
+            <ChevronRight className="w-4 h-4 text-[#e5b31a]/60 group-hover:text-[#ffd23f] group-hover:translate-x-0.5 transition-all flex-shrink-0" />
           </button>
 
         </div>

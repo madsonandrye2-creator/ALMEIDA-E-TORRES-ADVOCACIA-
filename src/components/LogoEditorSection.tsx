@@ -139,13 +139,13 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
     <div className="space-y-6">
       
       {/* 1. Live Visual Preview Card */}
-      <div className="bg-slate-900 rounded-2xl p-5 border-2 border-[#c5a059] shadow-xl text-white">
+      <div className="bg-slate-900 rounded-2xl p-5 border-2 border-[#e5b31a] shadow-xl text-white">
         <div className="flex items-center justify-between gap-2 pb-3 mb-4 border-b border-white/10">
           <div className="flex items-center gap-2 text-xs font-bold text-slate-300">
-            <Eye className="w-4 h-4 text-[#c5a059]" />
+            <Eye className="w-4 h-4 text-[#e5b31a]" />
             <span>PRÉ-VISUALIZAÇÃO EM TEMPO REAL NO SITE</span>
           </div>
-          <span className="text-[10px] bg-[#c5a059] text-[#180309] px-2 py-0.5 rounded font-black tracking-wider uppercase">
+          <span className="text-[10px] bg-[#e5b31a] text-[#180309] px-2 py-0.5 rounded font-black tracking-wider uppercase">
             {hasCustomImage ? 'IMAGEM PERSONALIZADA' : 'EMBLEMA VETORIAL'}
           </span>
         </div>
@@ -154,9 +154,9 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           
           {/* Preview A: Header Style (Dark) */}
-          <div className="bg-[#180309] p-4 rounded-xl border border-[#c5a059]/30 flex flex-col justify-center min-h-[90px]">
+          <div className="bg-[#180309] p-4 rounded-xl border border-[#e5b31a]/30 flex flex-col justify-center min-h-[90px]">
             <span className="text-[10px] uppercase font-bold text-slate-400 mb-2 tracking-wider flex items-center gap-1">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#c5a059]"></span>
+              <span className="w-1.5 h-1.5 rounded-full bg-[#e5b31a]"></span>
               No Cabeçalho &amp; Rodapé (Fundo Escuro)
             </span>
             <div className="p-2 bg-white/5 rounded-lg">
@@ -190,7 +190,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
       <div className="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-5">
         <div className="flex items-center justify-between">
           <h4 className="font-serif-title text-sm font-bold text-[#240710] flex items-center gap-2">
-            <Palette className="w-4 h-4 text-[#c5a059]" />
+            <Palette className="w-4 h-4 text-[#e5b31a]" />
             Destaque, Tamanho &amp; Apresentação da Logomarca
           </h4>
           <span className="text-[11px] text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200 font-semibold">
@@ -200,9 +200,9 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
 
         {/* Display Mode Switcher (Crucial for uploaded logos that already contain the name) */}
         {hasCustomImage && (
-          <div className="bg-amber-50/80 border-2 border-[#c5a059]/60 rounded-xl p-4 space-y-3">
+          <div className="bg-amber-50/80 border-2 border-[#e5b31a]/60 rounded-xl p-4 space-y-3">
             <label className="block text-xs font-black text-[#240710] uppercase flex items-center gap-2">
-              <Sparkles className="w-4 h-4 text-[#c5a059]" />
+              <Sparkles className="w-4 h-4 text-[#e5b31a]" />
               <span>Modo de Apresentação da Imagem do Logo</span>
             </label>
             
@@ -212,7 +212,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                 onClick={() => handleUpdate({ logoDisplayMode: 'image-only' })}
                 className={`p-3 rounded-xl border-2 text-left transition-all cursor-pointer ${
                   (formData.logoDisplayMode || 'auto') === 'image-only'
-                    ? 'bg-[#240710] text-white border-[#c5a059] shadow-md ring-2 ring-[#c5a059]/40'
+                    ? 'bg-[#240710] text-white border-[#e5b31a] shadow-md ring-2 ring-[#e5b31a]/40'
                     : 'bg-white hover:bg-slate-100 text-slate-800 border-slate-300'
                 }`}
               >
@@ -222,7 +222,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                     <span>Apenas a Imagem Grande</span>
                   </span>
                   {(formData.logoDisplayMode || 'auto') === 'image-only' && (
-                    <Check className="w-4 h-4 text-[#f6e088]" />
+                    <Check className="w-4 h-4 text-[#ffd23f]" />
                   )}
                 </div>
                 <p className="text-[11px] opacity-80 leading-snug">
@@ -235,7 +235,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                 onClick={() => handleUpdate({ logoDisplayMode: 'image-with-text' })}
                 className={`p-3 rounded-xl border-2 text-left transition-all cursor-pointer ${
                   formData.logoDisplayMode === 'image-with-text' || formData.logoDisplayMode === 'auto'
-                    ? 'bg-[#240710] text-white border-[#c5a059] shadow-md ring-2 ring-[#c5a059]/40'
+                    ? 'bg-[#240710] text-white border-[#e5b31a] shadow-md ring-2 ring-[#e5b31a]/40'
                     : 'bg-white hover:bg-slate-100 text-slate-800 border-slate-300'
                 }`}
               >
@@ -245,7 +245,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                     <span>Imagem + Texto ao Lado</span>
                   </span>
                   {(formData.logoDisplayMode === 'image-with-text' || formData.logoDisplayMode === 'auto') && (
-                    <Check className="w-4 h-4 text-[#f6e088]" />
+                    <Check className="w-4 h-4 text-[#ffd23f]" />
                   )}
                 </div>
                 <p className="text-[11px] opacity-80 leading-snug">
@@ -278,7 +278,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                     onClick={() => handleUpdate({ logoImageZoom: sz.id as any, logoSize: sz.id === 'medium' ? 'normal' : sz.id === 'large' ? 'large' : 'xlarge' })}
                     className={`py-2 px-1 text-center rounded-lg border text-xs font-bold transition-all cursor-pointer ${
                       isSelected
-                        ? 'bg-[#240710] text-[#f6e088] border-[#c5a059] shadow-sm'
+                        ? 'bg-[#240710] text-[#ffd23f] border-[#e5b31a] shadow-sm'
                         : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
                     }`}
                   >
@@ -309,7 +309,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                     onClick={() => handleUpdate({ logoBackdrop: bd.id as any })}
                     className={`py-2 px-2 text-center rounded-lg border text-[11px] font-bold transition-all cursor-pointer ${
                       isSelected
-                        ? 'bg-[#240710] text-[#f6e088] border-[#c5a059] shadow-sm'
+                        ? 'bg-[#240710] text-[#ffd23f] border-[#e5b31a] shadow-sm'
                         : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
                     }`}
                   >
@@ -369,7 +369,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                 : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
             }`}
           >
-            <Upload className="w-3.5 h-3.5 text-[#c5a059]" />
+            <Upload className="w-3.5 h-3.5 text-[#e5b31a]" />
             <span>1. Enviar Imagem / Arquivo de Logo</span>
           </button>
 
@@ -382,7 +382,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                 : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
             }`}
           >
-            <Layers className="w-3.5 h-3.5 text-[#c5a059]" />
+            <Layers className="w-3.5 h-3.5 text-[#e5b31a]" />
             <span>2. Emblema Vetorial &amp; Ícones</span>
           </button>
 
@@ -395,7 +395,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                 : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
             }`}
           >
-            <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+            <Sparkles className="w-3.5 h-3.5 text-[#e5b31a]" />
             <span>3. Modelos Prontos (Presets)</span>
           </button>
         </div>
@@ -407,7 +407,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
             {/* Drag & Drop / File Input Box */}
             <div
               onClick={() => fileInputRef.current?.click()}
-              className="border-2 border-dashed border-[#c5a059]/60 hover:border-[#c5a059] bg-amber-50/40 hover:bg-amber-50/80 rounded-2xl p-6 text-center cursor-pointer transition-all space-y-3 group"
+              className="border-2 border-dashed border-[#e5b31a]/60 hover:border-[#e5b31a] bg-amber-50/40 hover:bg-amber-50/80 rounded-2xl p-6 text-center cursor-pointer transition-all space-y-3 group"
             >
               <input
                 ref={fileInputRef}
@@ -417,7 +417,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                 className="hidden"
               />
 
-              <div className="w-14 h-14 rounded-full bg-[#240710] text-[#f6e088] flex items-center justify-center mx-auto shadow-md group-hover:scale-110 transition-transform">
+              <div className="w-14 h-14 rounded-full bg-[#240710] text-[#ffd23f] flex items-center justify-center mx-auto shadow-md group-hover:scale-110 transition-transform">
                 <Upload className="w-7 h-7" />
               </div>
 
@@ -431,7 +431,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
               </div>
 
               <div className="inline-flex items-center gap-1.5 bg-[#240710] text-white text-xs font-bold px-4 py-2 rounded-lg shadow group-hover:bg-[#3d0f1e] transition-colors">
-                <ImageIcon className="w-4 h-4 text-[#c5a059]" />
+                <ImageIcon className="w-4 h-4 text-[#e5b31a]" />
                 <span>Escolher Arquivo do Computador</span>
               </div>
             </div>
@@ -446,7 +446,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
             {/* URL Alternative */}
             <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
               <label className="block text-xs font-bold text-slate-700 uppercase flex items-center gap-1.5">
-                <LinkIcon className="w-3.5 h-3.5 text-[#c5a059]" />
+                <LinkIcon className="w-3.5 h-3.5 text-[#e5b31a]" />
                 <span>Ou Cole o Link direto da Imagem do Logo (URL)</span>
               </label>
               <div className="flex gap-2">
@@ -519,7 +519,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                       }}
                       className={`p-3 rounded-xl border flex flex-col items-center justify-center gap-2 transition-all cursor-pointer ${
                         isSelected
-                          ? 'bg-[#240710] text-[#f6e088] border-[#c5a059] ring-2 ring-[#c5a059]/40 shadow-md'
+                          ? 'bg-[#240710] text-[#ffd23f] border-[#e5b31a] ring-2 ring-[#e5b31a]/40 shadow-md'
                           : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-200'
                       }`}
                     >
@@ -562,7 +562,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                       onClick={() => handleUpdate({ logoShape: s.id as any, logoType: 'icon' })}
                       className={`py-2 px-3 rounded-lg border text-xs font-bold transition-all cursor-pointer ${
                         currentShape === s.id && formData.logoType !== 'image'
-                          ? 'bg-[#240710] text-[#f6e088] border-[#c5a059]'
+                          ? 'bg-[#240710] text-[#ffd23f] border-[#e5b31a]'
                           : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
                       }`}
                     >
@@ -591,7 +591,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                       onClick={() => handleUpdate({ logoColorTheme: t.id as any, logoType: 'icon' })}
                       className={`py-2 px-2 rounded-lg border text-[11px] font-bold transition-all cursor-pointer ${
                         currentTheme === t.id && formData.logoType !== 'image'
-                          ? 'bg-[#240710] text-[#f6e088] border-[#c5a059]'
+                          ? 'bg-[#240710] text-[#ffd23f] border-[#e5b31a]'
                           : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
                       }`}
                     >
@@ -627,7 +627,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                       logoUrl: '',
                     });
                   }}
-                  className="bg-white hover:bg-amber-50/40 p-4 rounded-xl border border-slate-200 hover:border-[#c5a059] shadow-sm hover:shadow-md transition-all cursor-pointer flex items-center justify-between group"
+                  className="bg-white hover:bg-amber-50/40 p-4 rounded-xl border border-slate-200 hover:border-[#e5b31a] shadow-sm hover:shadow-md transition-all cursor-pointer flex items-center justify-between group"
                 >
                   <div className="space-y-1">
                     <span className="font-serif-title font-bold text-xs text-[#240710] group-hover:text-amber-900 block">
@@ -638,7 +638,7 @@ export const LogoEditorSection: React.FC<LogoEditorSectionProps> = ({
                     </span>
                   </div>
 
-                  <div className="w-10 h-10 rounded-lg bg-[#240710] text-[#f6e088] border border-[#c5a059] flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+                  <div className="w-10 h-10 rounded-lg bg-[#240710] text-[#ffd23f] border border-[#e5b31a] flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
                     {React.createElement(LOGO_ICONS[preset.logoIcon] || Scale, { className: 'w-5 h-5' })}
                   </div>
                 </div>

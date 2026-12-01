@@ -21,7 +21,7 @@ const MainLayout: React.FC = () => {
   const { activeView } = useApp();
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 selection:bg-[#c5a059] selection:text-white">
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 selection:bg-[#e5b31a] selection:text-white">
       <AdminToolbar />
       <Header />
 

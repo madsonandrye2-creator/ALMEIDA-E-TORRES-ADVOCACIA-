@@ -10,15 +10,15 @@
   }
 }
 
-/* Custom Gold and Navy utilities */
+/* Custom Gold and Dark Wine utilities */
 .gold-gradient-text {
-  background: linear-gradient(135deg, #d4af37 0%, #f6e088 50%, #b38e42 100%);
+  background: linear-gradient(135deg, #e5b31a 0%, #ffd23f 50%, #b8860b 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .gold-border-gradient {
-  border-image: linear-gradient(to right, #b38e42, #f6e088, #b38e42) 1;
+  border-image: linear-gradient(to right, #b8860b, #ffd23f, #b8860b) 1;
 }
 
 /* Smooth custom scrollbars */
@@ -37,6 +37,6 @@
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #c5a059;
+  background: #e5b31a;
 }
 

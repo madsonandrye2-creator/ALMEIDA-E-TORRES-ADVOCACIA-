@@ -189,12 +189,12 @@ export const EditLawyerModal: React.FC<EditLawyerModalProps> = ({
 
   return createPortal(
     <div className="fixed inset-0 z-[100000] flex items-center justify-center bg-black/85 backdrop-blur-sm p-3 sm:p-6 overflow-y-auto animate-fade-in">
-      <div className="bg-white rounded-2xl max-w-2xl w-full border-2 border-[#c5a059] shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col relative z-[100001]">
+      <div className="bg-white rounded-2xl max-w-2xl w-full border-2 border-[#e5b31a] shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col relative z-[100001]">
         
         {/* Modal Header */}
-        <div className="bg-[#180309] text-white px-6 py-4 flex items-center justify-between border-b border-[#c5a059]/40 flex-shrink-0">
+        <div className="bg-[#180309] text-white px-6 py-4 flex items-center justify-between border-b border-[#e5b31a]/40 flex-shrink-0">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] flex items-center justify-center text-[#f6e088]">
+            <div className="w-9 h-9 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] flex items-center justify-center text-[#ffd23f]">
               <Scale className="w-5 h-5" />
             </div>
             <div>
@@ -202,7 +202,7 @@ export const EditLawyerModal: React.FC<EditLawyerModalProps> = ({
                 <h3 className="font-serif-title font-bold text-base sm:text-lg text-white">
                   {isCreatingNew ? 'Adicionar Novo Advogado à Equipe' : `Editar Informações de ${formData.name || 'Advogado'}`}
                 </h3>
-                <span className="text-[10px] bg-[#c5a059] text-[#180309] px-2 py-0.5 rounded font-black tracking-wider uppercase">
+                <span className="text-[10px] bg-[#e5b31a] text-[#180309] px-2 py-0.5 rounded font-black tracking-wider uppercase">
                   ADMIN
                 </span>
               </div>
@@ -250,7 +250,7 @@ export const EditLawyerModal: React.FC<EditLawyerModalProps> = ({
                 <button
                   type="button"
                   onClick={() => setShowAvatarPresets(!showAvatarPresets)}
-                  className="text-xs text-[#b38e42] hover:text-[#240710] font-bold flex items-center gap-1 underline"
+                  className="text-xs text-[#b8860b] hover:text-[#240710] font-bold flex items-center gap-1 underline"
                 >
                   <Sparkles className="w-3.5 h-3.5" />
                   <span>{showAvatarPresets ? 'Ocultar fotos sugeridas' : 'Escolher foto sugerida'}</span>
@@ -279,7 +279,7 @@ export const EditLawyerModal: React.FC<EditLawyerModalProps> = ({
                   disabled={uploadLoading}
                   className="bg-[#240710] hover:bg-[#3d0f1e] text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition-colors cursor-pointer"
                 >
-                  <Upload className="w-3.5 h-3.5 text-[#c5a059]" />
+                  <Upload className="w-3.5 h-3.5 text-[#e5b31a]" />
                   <span>{uploadLoading ? 'Otimizando Foto...' : 'Enviar Foto do Computador'}</span>
                 </button>
 
@@ -308,7 +308,7 @@ export const EditLawyerModal: React.FC<EditLawyerModalProps> = ({
                         onClick={() => setFormData({ ...formData, avatarUrl: avatar.url })}
                         className={`relative rounded-lg overflow-hidden border-2 aspect-square transition-all ${
                           formData.avatarUrl === avatar.url
-                            ? 'border-[#c5a059] ring-2 ring-[#c5a059]/40 scale-105'
+                            ? 'border-[#e5b31a] ring-2 ring-[#e5b31a]/40 scale-105'
                             : 'border-slate-300 hover:border-slate-400 opacity-80 hover:opacity-100'
                         }`}
                         title={avatar.label}
@@ -440,7 +440,7 @@ export const EditLawyerModal: React.FC<EditLawyerModalProps> = ({
           {/* Highlights checkbox */}
           <div className="bg-amber-50/60 border border-amber-200/80 rounded-xl p-3.5 flex items-center justify-between">
             <div className="flex items-center gap-2.5">
-              <Award className="w-4 h-4 text-[#b38e42]" />
+              <Award className="w-4 h-4 text-[#b8860b]" />
               <div>
                 <span className="text-xs font-bold text-[#240710] block">
                   Destaque Principal no Site
@@ -512,7 +512,7 @@ export const EditLawyerModal: React.FC<EditLawyerModalProps> = ({
                 type="submit"
                 className="bg-[#240710] hover:bg-[#3d0f1e] text-white text-xs font-bold px-6 py-2.5 rounded-lg flex items-center gap-2 shadow-lg transition-colors"
               >
-                <Save className="w-4 h-4 text-[#c5a059]" />
+                <Save className="w-4 h-4 text-[#e5b31a]" />
                 <span>{isCreatingNew ? 'Cadastrar Advogado' : 'Salvar Alterações'}</span>
               </button>
             </div>

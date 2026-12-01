@@ -221,10 +221,10 @@ export const AuthModal: React.FC = () => {
 
   return createPortal(
     <div className="fixed inset-0 z-[100000] bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto animate-in fade-in duration-200">
-      <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative overflow-hidden my-8 z-[100001]">
+      <div className="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative overflow-hidden my-8 z-[100001]">
         
         {/* Top accent bar */}
-        <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#b38e42] via-[#f6e088] to-[#b38e42]" />
+        <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#b8860b] via-[#ffd23f] to-[#b8860b]" />
 
         {/* Close button */}
         <button
@@ -237,11 +237,11 @@ export const AuthModal: React.FC = () => {
 
         {/* Top Header */}
         <div className="text-center mb-6 pt-1">
-          <div className="w-12 h-12 rounded-xl bg-[#240710] text-[#c5a059] border border-[#c5a059]/50 flex items-center justify-center mx-auto mb-3 shadow-md">
+          <div className="w-12 h-12 rounded-xl bg-[#240710] text-[#e5b31a] border border-[#e5b31a]/50 flex items-center justify-center mx-auto mb-3 shadow-md">
             {authMode === 'signup' ? (
               <UserPlus className="w-6 h-6" />
             ) : authMode === 'google-direct' ? (
-              <Sparkles className="w-6 h-6 text-[#f6e088]" />
+              <Sparkles className="w-6 h-6 text-[#ffd23f]" />
             ) : (
               <UserIcon className="w-6 h-6" />
             )}
@@ -280,7 +280,7 @@ export const AuthModal: React.FC = () => {
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              <UserPlus className="w-3.5 h-3.5 text-[#c5a059]" />
+              <UserPlus className="w-3.5 h-3.5 text-[#e5b31a]" />
               <span>Criar Conta</span>
             </button>
 
@@ -297,14 +297,14 @@ export const AuthModal: React.FC = () => {
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              <LogIn className="w-3.5 h-3.5 text-[#c5a059]" />
+              <LogIn className="w-3.5 h-3.5 text-[#e5b31a]" />
               <span>Já sou Cliente (Entrar)</span>
             </button>
           </div>
         ) : (
           <div className="flex items-center justify-between p-2.5 bg-amber-50 border border-amber-200 rounded-xl mb-5">
             <span className="text-xs font-semibold text-amber-900 flex items-center gap-1.5">
-              <Sparkles className="w-4 h-4 text-[#c5a059]" />
+              <Sparkles className="w-4 h-4 text-[#e5b31a]" />
               Autenticação Google Rápida
             </span>
             <button
@@ -409,7 +409,7 @@ export const AuthModal: React.FC = () => {
                     value={googleEmailInput}
                     onChange={(e) => setGoogleEmailInput(e.target.value)}
                     placeholder="seuemail@gmail.com"
-                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all pl-10"
+                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all pl-10"
                   />
                   <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
                 </div>
@@ -425,7 +425,7 @@ export const AuthModal: React.FC = () => {
                     value={googleNameInput}
                     onChange={(e) => setGoogleNameInput(e.target.value)}
                     placeholder="Ex: João da Silva"
-                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all pl-10"
+                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all pl-10"
                   />
                   <UserIcon className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
                 </div>
@@ -436,7 +436,7 @@ export const AuthModal: React.FC = () => {
                 disabled={loading}
                 className="w-full bg-[#240710] hover:bg-[#3d0f1e] text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 rounded-xl transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer mt-1"
               >
-                <Check className="w-4 h-4 text-[#c5a059]" />
+                <Check className="w-4 h-4 text-[#e5b31a]" />
                 <span>{loading ? 'Acessando...' : 'Acessar com este E-mail Google'}</span>
               </button>
             </form>
@@ -457,7 +457,7 @@ export const AuthModal: React.FC = () => {
                   value={signInIdentifier}
                   onChange={(e) => setSignInIdentifier(e.target.value)}
                   placeholder="seuemail@exemplo.com ou 000.000.000-00"
-                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all pl-10"
+                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all pl-10"
                 />
                 <UserIcon className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
               </div>
@@ -471,7 +471,7 @@ export const AuthModal: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setShowForgotNotice(!showForgotNotice)}
-                  className="text-[11px] text-[#b38e42] hover:underline font-medium cursor-pointer"
+                  className="text-[11px] text-[#b8860b] hover:underline font-medium cursor-pointer"
                 >
                   Esqueceu a senha?
                 </button>
@@ -483,7 +483,7 @@ export const AuthModal: React.FC = () => {
                   value={signInPassword}
                   onChange={(e) => setSignInPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all pl-10 pr-10"
+                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all pl-10 pr-10"
                 />
                 <Lock className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
                 
@@ -496,7 +496,7 @@ export const AuthModal: React.FC = () => {
                   aria-label={showSignInPassword ? 'Ocultar senha' : 'Ver senha digitada'}
                 >
                   {showSignInPassword ? (
-                    <EyeOff className="w-4 h-4 text-[#b38e42]" />
+                    <EyeOff className="w-4 h-4 text-[#b8860b]" />
                   ) : (
                     <Eye className="w-4 h-4" />
                   )}
@@ -511,7 +511,7 @@ export const AuthModal: React.FC = () => {
                 <button
                   type="button"
                   onClick={handleForgotPasswordWhatsApp}
-                  className="bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] font-bold px-3 py-1.5 rounded text-[11px] uppercase tracking-wider cursor-pointer"
+                  className="bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] font-bold px-3 py-1.5 rounded text-[11px] uppercase tracking-wider cursor-pointer"
                 >
                   Falar no WhatsApp do Escritório
                 </button>
@@ -523,7 +523,7 @@ export const AuthModal: React.FC = () => {
               disabled={loading || googleLoading}
               className="w-full bg-[#240710] hover:bg-[#3d0f1e] text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 rounded-xl transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer"
             >
-              <LogIn className="w-4 h-4 text-[#c5a059]" />
+              <LogIn className="w-4 h-4 text-[#e5b31a]" />
               <span>{loading ? 'Entrando...' : 'Entrar no Portal do Cliente'}</span>
             </button>
           </form>
@@ -543,7 +543,7 @@ export const AuthModal: React.FC = () => {
                   value={signUpName}
                   onChange={(e) => setSignUpName(e.target.value)}
                   placeholder="Ex: João da Silva"
-                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-10"
+                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-10"
                 />
                 <UserIcon className="w-4 h-4 text-slate-400 absolute left-3.5 top-2.5" />
               </div>
@@ -560,7 +560,7 @@ export const AuthModal: React.FC = () => {
                   value={signUpEmail}
                   onChange={(e) => setSignUpEmail(e.target.value)}
                   placeholder="seuemail@exemplo.com"
-                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-10"
+                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-10"
                 />
                 <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-2.5" />
               </div>
@@ -579,7 +579,7 @@ export const AuthModal: React.FC = () => {
                     onChange={handleCpfChange}
                     placeholder="000.000.000-00"
                     maxLength={14}
-                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-3 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-9 font-mono"
+                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-3 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-9 font-mono"
                   />
                   <FileText className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
                 </div>
@@ -595,7 +595,7 @@ export const AuthModal: React.FC = () => {
                     value={signUpPhone}
                     onChange={(e) => setSignUpPhone(e.target.value)}
                     placeholder="(11) 90000-0000"
-                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-3 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-9"
+                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-3 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-9"
                   />
                   <Phone className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
                 </div>
@@ -615,7 +615,7 @@ export const AuthModal: React.FC = () => {
                     value={signUpPassword}
                     onChange={(e) => setSignUpPassword(e.target.value)}
                     placeholder="Mínimo 6 dígitos"
-                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-3 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-9 pr-8"
+                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-3 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-9 pr-8"
                   />
                   <Lock className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
                   
@@ -628,7 +628,7 @@ export const AuthModal: React.FC = () => {
                     aria-label={showSignUpPassword ? 'Ocultar senha' : 'Ver senha digitada'}
                   >
                     {showSignUpPassword ? (
-                      <EyeOff className="w-3.5 h-3.5 text-[#b38e42]" />
+                      <EyeOff className="w-3.5 h-3.5 text-[#b8860b]" />
                     ) : (
                       <Eye className="w-3.5 h-3.5" />
                     )}
@@ -648,7 +648,7 @@ export const AuthModal: React.FC = () => {
                     value={signUpConfirmPassword}
                     onChange={(e) => setSignUpConfirmPassword(e.target.value)}
                     placeholder="Repita a senha"
-                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-3 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-9 pr-8"
+                    className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-3 py-2 text-sm text-slate-900 focus:outline-none transition-all pl-9 pr-8"
                   />
                   <Lock className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
                   
@@ -661,7 +661,7 @@ export const AuthModal: React.FC = () => {
                     aria-label={showSignUpConfirmPassword ? 'Ocultar senha' : 'Ver senha digitada'}
                   >
                     {showSignUpConfirmPassword ? (
-                      <EyeOff className="w-3.5 h-3.5 text-[#b38e42]" />
+                      <EyeOff className="w-3.5 h-3.5 text-[#b8860b]" />
                     ) : (
                       <Eye className="w-3.5 h-3.5" />
                     )}
@@ -671,7 +671,7 @@ export const AuthModal: React.FC = () => {
             </div>
 
             <div className="bg-slate-50 border border-slate-200 rounded-lg p-2.5 text-[11px] text-slate-600 flex items-start gap-2">
-              <ShieldCheck className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
+              <ShieldCheck className="w-4 h-4 text-[#e5b31a] flex-shrink-0 mt-0.5" />
               <span>Sua conta de cliente garante sigilo profissional absoluto e acesso instantâneo ao andamento dos seus processos.</span>
             </div>
 
@@ -680,7 +680,7 @@ export const AuthModal: React.FC = () => {
               disabled={loading || googleLoading}
               className="w-full bg-[#240710] hover:bg-[#3d0f1e] text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 rounded-xl transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer"
             >
-              <UserPlus className="w-4 h-4 text-[#c5a059]" />
+              <UserPlus className="w-4 h-4 text-[#e5b31a]" />
               <span>{loading ? 'Criando Conta...' : 'Finalizar Cadastro de Cliente'}</span>
             </button>
           </form>
@@ -689,7 +689,7 @@ export const AuthModal: React.FC = () => {
         {/* Informative Footer for Client Security & Discreet Admin Entrance */}
         <div className="mt-5 pt-3 border-t border-slate-100 flex flex-col items-center gap-1.5 text-center">
           <p className="text-[11px] text-slate-400 flex items-center justify-center gap-1.5">
-            <ShieldCheck className="w-3.5 h-3.5 text-[#c5a059]" />
+            <ShieldCheck className="w-3.5 h-3.5 text-[#e5b31a]" />
             <span>Ambiente seguro e criptografado sob normas da OAB e LGPD</span>
           </p>
 

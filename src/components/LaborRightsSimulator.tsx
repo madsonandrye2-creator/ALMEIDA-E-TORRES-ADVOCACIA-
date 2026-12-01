@@ -51,12 +51,12 @@ export const LaborRightsSimulator: React.FC = () => {
   };
 
   return (
-    <section className="py-16 bg-[#180309] text-white border-y border-[#c5a059]/30 relative overflow-hidden">
+    <section className="py-16 bg-[#180309] text-white border-y border-[#e5b31a]/30 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         
         <div className="max-w-3xl mx-auto text-center mb-10">
-          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#f6e088] bg-[#c5a059]/15 px-3 py-1 rounded-md border border-[#c5a059]/30 mb-3">
-            <Calculator className="w-3.5 h-3.5 text-[#c5a059]" />
+          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#ffd23f] bg-[#e5b31a]/15 px-3 py-1 rounded-md border border-[#e5b31a]/30 mb-3">
+            <Calculator className="w-3.5 h-3.5 text-[#e5b31a]" />
             <span>Ferramenta Informativa Gratuita</span>
           </div>
           <h2 className="font-serif-title text-2xl sm:text-3xl font-bold text-white mb-3">
@@ -67,7 +67,7 @@ export const LaborRightsSimulator: React.FC = () => {
           </p>
         </div>
 
-        <div className="max-w-4xl mx-auto bg-[#240710] rounded-2xl p-6 sm:p-8 border border-[#c5a059]/40 shadow-2xl">
+        <div className="max-w-4xl mx-auto bg-[#240710] rounded-2xl p-6 sm:p-8 border border-[#e5b31a]/40 shadow-2xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             {/* Inputs Column */}
@@ -79,7 +79,7 @@ export const LaborRightsSimulator: React.FC = () => {
                 <select
                   value={dismissalType}
                   onChange={(e) => setDismissalType(e.target.value as any)}
-                  className="w-full bg-[#180309] border border-white/20 focus:border-[#c5a059] rounded-lg p-2.5 text-xs text-white"
+                  className="w-full bg-[#180309] border border-white/20 focus:border-[#e5b31a] rounded-lg p-2.5 text-xs text-white"
                 >
                   <option value="sem_justa_causa">Demissão sem justa causa pelo empregador</option>
                   <option value="rescisao_indireta">Rescisão Indireta (Falta grave da empresa / Atraso de salário)</option>
@@ -98,7 +98,7 @@ export const LaborRightsSimulator: React.FC = () => {
                     value={salary}
                     onChange={(e) => setSalary(e.target.value)}
                     placeholder="Ex: 3500"
-                    className="w-full bg-[#180309] border border-white/20 focus:border-[#c5a059] rounded-lg p-2.5 text-xs text-white"
+                    className="w-full bg-[#180309] border border-white/20 focus:border-[#e5b31a] rounded-lg p-2.5 text-xs text-white"
                   />
                 </div>
 
@@ -111,7 +111,7 @@ export const LaborRightsSimulator: React.FC = () => {
                     value={monthsWorked}
                     onChange={(e) => setMonthsWorked(e.target.value)}
                     placeholder="Ex: 24"
-                    className="w-full bg-[#180309] border border-white/20 focus:border-[#c5a059] rounded-lg p-2.5 text-xs text-white"
+                    className="w-full bg-[#180309] border border-white/20 focus:border-[#e5b31a] rounded-lg p-2.5 text-xs text-white"
                   />
                 </div>
               </div>
@@ -122,7 +122,7 @@ export const LaborRightsSimulator: React.FC = () => {
                     type="checkbox"
                     checked={hasUnpaidOvertime}
                     onChange={(e) => setHasUnpaidOvertime(e.target.checked)}
-                    className="rounded text-[#c5a059] focus:ring-[#c5a059]"
+                    className="rounded text-[#e5b31a] focus:ring-[#e5b31a]"
                   />
                   <span>Fazia horas extras, trabalhava em feriados ou não tinha intervalo completo</span>
                 </label>
@@ -132,7 +132,7 @@ export const LaborRightsSimulator: React.FC = () => {
                     type="checkbox"
                     checked={noFormalContract}
                     onChange={(e) => setNoFormalContract(e.target.checked)}
-                    className="rounded text-[#c5a059] focus:ring-[#c5a059]"
+                    className="rounded text-[#e5b31a] focus:ring-[#e5b31a]"
                   />
                   <span>Trabalhou sem carteira assinada ou como falso PJ (Pejotização)</span>
                 </label>
@@ -140,12 +140,12 @@ export const LaborRightsSimulator: React.FC = () => {
             </div>
 
             {/* Results & CTA Column */}
-            <div className="lg:col-span-5 bg-[#180309] rounded-xl p-6 border border-[#c5a059]/40 text-center">
-              <span className="text-[10px] uppercase font-bold text-[#c5a059] tracking-wider block mb-1">
+            <div className="lg:col-span-5 bg-[#180309] rounded-xl p-6 border border-[#e5b31a]/40 text-center">
+              <span className="text-[10px] uppercase font-bold text-[#e5b31a] tracking-wider block mb-1">
                 Estimativa Referencial de Verbas
               </span>
               
-              <div className="font-serif-title text-2xl sm:text-3xl font-extrabold text-[#f6e088] mb-1">
+              <div className="font-serif-title text-2xl sm:text-3xl font-extrabold text-[#ffd23f] mb-1">
                 R$ {totalEstimate.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
               </div>
               
@@ -155,7 +155,7 @@ export const LaborRightsSimulator: React.FC = () => {
 
               <button
                 onClick={handleSendToLawyer}
-                className="w-full bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] font-bold text-xs uppercase tracking-wider py-3.5 px-4 rounded-lg transition-all shadow-lg flex items-center justify-center gap-2"
+                className="w-full bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] font-bold text-xs uppercase tracking-wider py-3.5 px-4 rounded-lg transition-all shadow-lg flex items-center justify-center gap-2"
               >
                 <MessageCircle className="w-4 h-4 fill-[#180309]/20" />
                 <span>Enviar Cálculo para o Advogado</span>

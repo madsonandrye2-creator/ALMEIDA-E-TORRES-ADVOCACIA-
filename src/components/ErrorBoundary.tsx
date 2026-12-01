@@ -44,7 +44,7 @@ export class ErrorBoundary extends Component<Props, State> {
       return (
         <div className="min-h-screen bg-slate-900 text-slate-100 flex items-center justify-center p-6">
           <div className="max-w-lg w-full bg-slate-800 border border-amber-500/40 rounded-2xl p-6 sm:p-8 shadow-2xl text-center">
-            <div className="w-16 h-16 rounded-2xl bg-amber-500/20 text-[#f6e088] border border-amber-500/30 flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 rounded-2xl bg-amber-500/20 text-[#ffd23f] border border-amber-500/30 flex items-center justify-center mx-auto mb-4">
               <AlertTriangle className="w-8 h-8" />
             </div>
 
@@ -66,7 +66,7 @@ export class ErrorBoundary extends Component<Props, State> {
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
               <button
                 onClick={this.handleReload}
-                className="w-full sm:w-auto bg-[#c5a059] hover:bg-[#d4af37] text-[#180309] font-bold text-xs uppercase tracking-wider px-6 py-3 rounded-xl transition-all shadow-md flex items-center justify-center gap-2"
+                className="w-full sm:w-auto bg-[#e5b31a] hover:bg-[#f7c52b] text-[#180309] font-bold text-xs uppercase tracking-wider px-6 py-3 rounded-xl transition-all shadow-md flex items-center justify-center gap-2"
               >
                 <RefreshCw className="w-4 h-4" />
                 <span>Recarregar Página</span>

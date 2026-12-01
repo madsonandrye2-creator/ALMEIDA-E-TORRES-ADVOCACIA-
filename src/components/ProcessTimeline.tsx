@@ -38,7 +38,7 @@ export const ProcessTimeline: React.FC<ProcessTimelineProps> = ({ process }) => 
       <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8">
         <h4 className="font-serif-title text-base font-bold text-[#240710] mb-6 flex items-center justify-between">
           <span className="flex items-center gap-2">
-            <Scale className="w-5 h-5 text-[#c5a059]" />
+            <Scale className="w-5 h-5 text-[#e5b31a]" />
             Etapas do Procedimento Trabalhista
           </span>
           <span className="text-xs font-semibold px-3 py-1 bg-amber-100 text-amber-900 rounded-full border border-amber-300">
@@ -62,7 +62,7 @@ export const ProcessTimeline: React.FC<ProcessTimelineProps> = ({ process }) => 
                   key={stage.key}
                   className={`flex flex-col items-center text-center p-3 rounded-xl transition-all ${
                     isCurrent 
-                      ? 'bg-amber-50 border-2 border-[#c5a059] shadow-md -translate-y-1' 
+                      ? 'bg-amber-50 border-2 border-[#e5b31a] shadow-md -translate-y-1' 
                       : isCompleted
                       ? 'bg-white border border-green-200'
                       : 'bg-white/60 border border-slate-200 opacity-60'
@@ -71,7 +71,7 @@ export const ProcessTimeline: React.FC<ProcessTimelineProps> = ({ process }) => 
                   {/* Step Bubble */}
                   <div className={`w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs mb-2 shadow-sm ${
                     isCurrent
-                      ? 'bg-[#c5a059] text-[#180309] ring-4 ring-amber-200 animate-pulse'
+                      ? 'bg-[#e5b31a] text-[#180309] ring-4 ring-amber-200 animate-pulse'
                       : isCompleted
                       ? 'bg-green-600 text-white'
                       : 'bg-slate-200 text-slate-500'
@@ -117,7 +117,7 @@ export const ProcessTimeline: React.FC<ProcessTimelineProps> = ({ process }) => 
           </span>
         </div>
 
-        <div className="relative pl-6 sm:pl-8 space-y-6 before:content-[''] before:absolute before:top-3 before:bottom-3 before:left-3 sm:before:left-4 before:w-0.5 before:bg-[#c5a059]/40">
+        <div className="relative pl-6 sm:pl-8 space-y-6 before:content-[''] before:absolute before:top-3 before:bottom-3 before:left-3 sm:before:left-4 before:w-0.5 before:bg-[#e5b31a]/40">
           {[...process.timeline].reverse().map((event, index) => {
             const isLatest = index === 0;
 
@@ -126,18 +126,18 @@ export const ProcessTimeline: React.FC<ProcessTimelineProps> = ({ process }) => 
                 key={event.id}
                 className={`relative bg-slate-50 rounded-xl p-5 border transition-all ${
                   isLatest 
-                    ? 'border-[#c5a059] bg-amber-50/30 shadow-md ring-1 ring-[#c5a059]/30' 
+                    ? 'border-[#e5b31a] bg-amber-50/30 shadow-md ring-1 ring-[#e5b31a]/30' 
                     : 'border-slate-200 hover:border-slate-300'
                 }`}
               >
                 {/* Node pin */}
                 <div className={`absolute -left-[31px] sm:-left-[35px] top-5 w-4 h-4 rounded-full border-2 border-white shadow-sm ${
-                  isLatest ? 'bg-[#c5a059] ring-2 ring-[#c5a059]/40' : 'bg-slate-400'
+                  isLatest ? 'bg-[#e5b31a] ring-2 ring-[#e5b31a]/40' : 'bg-slate-400'
                 }`} />
 
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#240710] text-[#f6e088]">
+                    <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#240710] text-[#ffd23f]">
                       {event.date}
                     </span>
                     {isLatest && (
@@ -148,7 +148,7 @@ export const ProcessTimeline: React.FC<ProcessTimelineProps> = ({ process }) => 
                   </div>
 
                   <span className="text-xs text-slate-500 flex items-center gap-1 font-medium">
-                    <User className="w-3.5 h-3.5 text-[#c5a059]" />
+                    <User className="w-3.5 h-3.5 text-[#e5b31a]" />
                     {event.authorName}
                   </span>
                 </div>
@@ -162,7 +162,7 @@ export const ProcessTimeline: React.FC<ProcessTimelineProps> = ({ process }) => 
                 </p>
 
                 {event.notes && (
-                  <div className="bg-white border-l-4 border-[#c5a059] p-3 rounded-r-lg shadow-sm text-xs text-slate-700 mt-2">
+                  <div className="bg-white border-l-4 border-[#e5b31a] p-3 rounded-r-lg shadow-sm text-xs text-slate-700 mt-2">
                     <span className="font-bold text-[#240710] block mb-0.5">
                       Observação / Orientação Jurídica:
                     </span>

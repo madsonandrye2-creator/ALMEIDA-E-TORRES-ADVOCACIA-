@@ -111,12 +111,12 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
   return createPortal(
     <>
       <div className="fixed inset-0 z-[99999] flex items-center justify-center bg-black/85 backdrop-blur-sm p-3 sm:p-6 overflow-y-auto animate-fade-in">
-        <div className="bg-white rounded-2xl max-w-3xl w-full border-2 border-[#c5a059] shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col relative z-[100000]">
+        <div className="bg-white rounded-2xl max-w-3xl w-full border-2 border-[#e5b31a] shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col relative z-[100000]">
           
           {/* Modal Header */}
-          <div className="bg-[#180309] text-white px-6 py-4 flex items-center justify-between border-b border-[#c5a059]/40 flex-shrink-0">
+          <div className="bg-[#180309] text-white px-6 py-4 flex items-center justify-between border-b border-[#e5b31a]/40 flex-shrink-0">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] flex items-center justify-center text-[#f6e088]">
+              <div className="w-9 h-9 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] flex items-center justify-center text-[#ffd23f]">
                 <Scale className="w-5 h-5" />
               </div>
               <div>
@@ -124,7 +124,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                   <h3 className="font-serif-title font-bold text-base text-white">
                     Alterar Informações do Site
                   </h3>
-                  <span className="text-[10px] bg-[#c5a059] text-[#180309] px-2 py-0.5 rounded font-black tracking-wider uppercase">
+                  <span className="text-[10px] bg-[#e5b31a] text-[#180309] px-2 py-0.5 rounded font-black tracking-wider uppercase">
                     ADMIN
                   </span>
                 </div>
@@ -153,7 +153,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                   : 'text-slate-600 hover:bg-white'
               }`}
             >
-              <Phone className="w-3.5 h-3.5 text-[#c5a059]" />
+              <Phone className="w-3.5 h-3.5 text-[#e5b31a]" />
               <span>Telefones &amp; WhatsApp</span>
             </button>
 
@@ -162,11 +162,11 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
               onClick={() => setActiveTab('lawyers')}
               className={`px-3.5 py-1.5 rounded-lg transition-all flex items-center gap-1.5 cursor-pointer ${
                 activeTab === 'lawyers'
-                  ? 'bg-[#240710] text-[#f6e088] shadow border border-[#c5a059]'
+                  ? 'bg-[#240710] text-[#ffd23f] shadow border border-[#e5b31a]'
                   : 'text-slate-700 bg-amber-50 hover:bg-white'
               }`}
             >
-              <Users className="w-3.5 h-3.5 text-[#c5a059]" />
+              <Users className="w-3.5 h-3.5 text-[#e5b31a]" />
               <span>Advogados ({lawyers.length})</span>
             </button>
 
@@ -179,7 +179,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                   : 'text-slate-600 hover:bg-white'
               }`}
             >
-              <MapPin className="w-3.5 h-3.5 text-[#c5a059]" />
+              <MapPin className="w-3.5 h-3.5 text-[#e5b31a]" />
               <span>Endereço &amp; Localização</span>
             </button>
 
@@ -192,7 +192,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                   : 'text-slate-600 hover:bg-white'
               }`}
             >
-              <FileText className="w-3.5 h-3.5 text-[#c5a059]" />
+              <FileText className="w-3.5 h-3.5 text-[#e5b31a]" />
               <span>Textos &amp; Hero</span>
             </button>
 
@@ -205,7 +205,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                   : 'text-slate-600 hover:bg-white'
               }`}
             >
-              <BarChart3 className="w-3.5 h-3.5 text-[#c5a059]" />
+              <BarChart3 className="w-3.5 h-3.5 text-[#e5b31a]" />
               <span>Métricas &amp; Números</span>
             </button>
 
@@ -214,11 +214,11 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
               onClick={() => setActiveTab('logo')}
               className={`px-3.5 py-1.5 rounded-lg transition-all flex items-center gap-1.5 cursor-pointer ${
                 activeTab === 'logo'
-                  ? 'bg-[#240710] text-[#f6e088] shadow border border-[#c5a059]'
+                  ? 'bg-[#240710] text-[#ffd23f] shadow border border-[#e5b31a]'
                   : 'text-slate-700 bg-amber-50 hover:bg-white'
               }`}
             >
-              <Palette className="w-3.5 h-3.5 text-[#c5a059]" />
+              <Palette className="w-3.5 h-3.5 text-[#e5b31a]" />
               <span>Logomarca da Empresa</span>
             </button>
 
@@ -231,7 +231,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                   : 'text-slate-600 hover:bg-white'
               }`}
             >
-              <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+              <Sparkles className="w-3.5 h-3.5 text-[#e5b31a]" />
               <span>Identidade</span>
             </button>
           </div>
@@ -244,7 +244,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
               <div className="space-y-4">
                 <div className="bg-amber-50/80 border border-amber-200/80 rounded-xl p-3.5 text-xs text-amber-950 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                   <div className="flex items-center gap-2">
-                    <Users className="w-4 h-4 text-[#c5a059] flex-shrink-0" />
+                    <Users className="w-4 h-4 text-[#e5b31a] flex-shrink-0" />
                     <span>
                       Gerencie as fotos, nomes, OAB, especialidades e contatos de todos os advogados do escritório.
                     </span>
@@ -256,7 +256,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                       setIsCreatingLawyer(true);
                       setIsEditLawyerOpen(true);
                     }}
-                    className="bg-[#240710] hover:bg-[#3d0f1e] text-[#f6e088] text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1 flex-shrink-0 shadow cursor-pointer"
+                    className="bg-[#240710] hover:bg-[#3d0f1e] text-[#ffd23f] text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1 flex-shrink-0 shadow cursor-pointer"
                   >
                     <Plus className="w-3.5 h-3.5" />
                     <span>+ Adicionar Advogado</span>
@@ -286,7 +286,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                         <img
                           src={lawyer.avatarUrl}
                           alt={lawyer.name}
-                          className="w-12 h-12 rounded-lg object-cover border border-[#c5a059] flex-shrink-0 bg-slate-200"
+                          className="w-12 h-12 rounded-lg object-cover border border-[#e5b31a] flex-shrink-0 bg-slate-200"
                           referrerPolicy="no-referrer"
                           onError={(e) => {
                             (e.target as HTMLElement).setAttribute('src', 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400');
@@ -301,7 +301,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                               {lawyer.oab}
                             </span>
                           </div>
-                          <p className="text-[11px] text-[#b38e42] font-semibold truncate">
+                          <p className="text-[11px] text-[#b8860b] font-semibold truncate">
                             {lawyer.roleTitle}
                           </p>
                           <p className="text-[11px] text-slate-500 truncate">
@@ -343,7 +343,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                               }}
                               className="bg-white hover:bg-amber-50 text-[#240710] border border-amber-300 px-2.5 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 shadow-sm transition-colors cursor-pointer"
                             >
-                              <Edit3 className="w-3.5 h-3.5 text-[#c5a059]" />
+                              <Edit3 className="w-3.5 h-3.5 text-[#e5b31a]" />
                               <span>Editar</span>
                             </button>
                             <button
@@ -373,7 +373,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
             {activeTab === 'contacts' && (
               <div className="space-y-4">
                 <div className="bg-amber-50/80 border border-amber-200/80 rounded-xl p-3.5 text-xs text-amber-950 flex items-start gap-2">
-                  <Sparkles className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
+                  <Sparkles className="w-4 h-4 text-[#e5b31a] flex-shrink-0 mt-0.5" />
                   <span>
                     As alterações feitas aqui atualizam imediatamente os botões do WhatsApp, cabeçalho, rodapé e página de contato em todo o site.
                   </span>
@@ -497,7 +497,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
             {activeTab === 'location' && (
               <div className="space-y-4">
                 <div className="bg-amber-50/80 border border-amber-200/80 rounded-xl p-3.5 text-xs text-amber-950 flex items-start gap-2">
-                  <MapPin className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#e5b31a] flex-shrink-0 mt-0.5" />
                   <span>
                     O endereço é exibido no topo, no rodapé, na página de contato e nas instruções enviadas aos clientes.
                   </span>
@@ -589,7 +589,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                           href={formData.googleMapsUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="bg-[#240710] hover:bg-[#3d0f1e] text-[#f6e088] text-xs font-bold px-3 py-2 rounded-lg flex items-center gap-1 flex-shrink-0 transition-colors"
+                          className="bg-[#240710] hover:bg-[#3d0f1e] text-[#ffd23f] text-xs font-bold px-3 py-2 rounded-lg flex items-center gap-1 flex-shrink-0 transition-colors"
                         >
                           <ExternalLink className="w-3.5 h-3.5" />
                           <span>Ver no Mapa</span>
@@ -760,7 +760,7 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
                 className="text-xs text-[#240710] hover:underline font-bold flex items-center gap-1 cursor-pointer"
               >
                 <span>Abrir Painel Completo de Gestão</span>
-                <ExternalLink className="w-3.5 h-3.5 text-[#c5a059]" />
+                <ExternalLink className="w-3.5 h-3.5 text-[#e5b31a]" />
               </button>
 
               <div className="flex items-center gap-2 ml-auto">
@@ -774,16 +774,16 @@ export const QuickEditSiteModal: React.FC<QuickEditSiteModalProps> = ({
 
                 <button
                   type="submit"
-                  className="bg-[#240710] hover:bg-[#3d0f1e] text-white border-2 border-[#c5a059] px-6 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center gap-2 shadow-lg transition-all cursor-pointer"
+                  className="bg-[#240710] hover:bg-[#3d0f1e] text-white border-2 border-[#e5b31a] px-6 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center gap-2 shadow-lg transition-all cursor-pointer"
                 >
                   {savedSuccess ? (
                     <>
-                      <CheckCircle2 className="w-4 h-4 text-[#c5a059] animate-bounce" />
+                      <CheckCircle2 className="w-4 h-4 text-[#e5b31a] animate-bounce" />
                       <span>Salvo com Sucesso!</span>
                     </>
                   ) : (
                     <>
-                      <Save className="w-4 h-4 text-[#c5a059]" />
+                      <Save className="w-4 h-4 text-[#e5b31a]" />
                       <span>Salvar Alterações no Site</span>
                     </>
                   )}

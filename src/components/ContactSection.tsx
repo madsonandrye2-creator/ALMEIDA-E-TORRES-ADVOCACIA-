@@ -99,14 +99,14 @@ export const ContactSection: React.FC = () => {
               <AdminSectionEditButton tab="location" label="✏️ Alterar Endereço & Localização" />
             </div>
           )}
-          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#b38e42] bg-amber-50 px-3 py-1 rounded-md border border-amber-200/60 mb-3">
+          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#b8860b] bg-amber-50 px-3 py-1 rounded-md border border-amber-200/60 mb-3">
             <MessageCircle className="w-3.5 h-3.5" />
             <span>Fale com Nossos Especialistas</span>
           </div>
           <h2 className="font-serif-title text-3xl sm:text-4xl font-bold text-[#240710] mb-4">
             Atendimento ao Cliente &amp; Contato
           </h2>
-          <div className="w-16 h-1 bg-[#c5a059] mx-auto mb-5 rounded-full" />
+          <div className="w-16 h-1 bg-[#e5b31a] mx-auto mb-5 rounded-full" />
           <p className="text-slate-600 text-base leading-relaxed">
             Relate sua dúvida ou problema trabalhista no formulário abaixo. Nossa equipe analisará as informações e dará continuidade imediata ao seu atendimento pelo WhatsApp oficial.
           </p>
@@ -116,28 +116,28 @@ export const ContactSection: React.FC = () => {
           
           {/* Left Column: Office Contacts Card */}
           <div className="lg:col-span-5 flex flex-col justify-between">
-            <div className="bg-[#240710] rounded-2xl p-8 text-white shadow-xl border border-[#c5a059]/40 relative overflow-hidden mb-6">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-[#c5a059]/10 rounded-full blur-3xl pointer-events-none" />
+            <div className="bg-[#240710] rounded-2xl p-8 text-white shadow-xl border border-[#e5b31a]/40 relative overflow-hidden mb-6">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-[#e5b31a]/10 rounded-full blur-3xl pointer-events-none" />
 
-              <h3 className="font-serif-title text-2xl font-bold text-[#f6e088] mb-6">
+              <h3 className="font-serif-title text-2xl font-bold text-[#ffd23f] mb-6">
                 Canais de Atendimento
               </h3>
 
               <div className="space-y-6">
                 {/* WhatsApp */}
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] flex items-center justify-center flex-shrink-0 text-[#f6e088]">
+                  <div className="w-11 h-11 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] flex items-center justify-center flex-shrink-0 text-[#ffd23f]">
                     <MessageCircle className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs uppercase font-bold text-[#c5a059] tracking-wider block">
+                    <span className="text-xs uppercase font-bold text-[#e5b31a] tracking-wider block">
                       WhatsApp Oficial
                     </span>
                     <a
                       href={`https://wa.me/${officeSettings.whatsapp}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-base font-semibold text-white hover:text-[#f6e088] transition-colors"
+                      className="text-base font-semibold text-white hover:text-[#ffd23f] transition-colors"
                     >
                       {officeSettings.whatsappFormatted}
                     </a>
@@ -149,24 +149,24 @@ export const ContactSection: React.FC = () => {
 
                 {/* Telefone Fixo */}
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] flex items-center justify-center flex-shrink-0 text-[#f6e088]">
+                  <div className="w-11 h-11 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] flex items-center justify-center flex-shrink-0 text-[#ffd23f]">
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs uppercase font-bold text-[#c5a059] tracking-wider block">
+                    <span className="text-xs uppercase font-bold text-[#e5b31a] tracking-wider block">
                       Telefones de Atendimento
                     </span>
                     <div className="flex flex-col gap-0.5">
                       <a
                         href={`tel:${officeSettings.phone.replace(/\D/g, '')}`}
-                        className="text-base font-semibold text-white hover:text-[#f6e088] transition-colors"
+                        className="text-base font-semibold text-white hover:text-[#ffd23f] transition-colors"
                       >
                         {officeSettings.phone} <span className="text-xs text-slate-400 font-normal">(Fixo / PABX)</span>
                       </a>
                       {officeSettings.secondaryPhone && (
                         <a
                           href={`tel:${officeSettings.secondaryPhone.replace(/\D/g, '')}`}
-                          className="text-sm font-medium text-slate-200 hover:text-[#f6e088] transition-colors"
+                          className="text-sm font-medium text-slate-200 hover:text-[#ffd23f] transition-colors"
                         >
                           {officeSettings.secondaryPhone} <span className="text-xs text-slate-400 font-normal">(Plantão / Suporte)</span>
                         </a>
@@ -177,24 +177,24 @@ export const ContactSection: React.FC = () => {
 
                 {/* E-mails */}
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] flex items-center justify-center flex-shrink-0 text-[#f6e088]">
+                  <div className="w-11 h-11 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] flex items-center justify-center flex-shrink-0 text-[#ffd23f]">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs uppercase font-bold text-[#c5a059] tracking-wider block">
+                    <span className="text-xs uppercase font-bold text-[#e5b31a] tracking-wider block">
                       E-mails Oficiais
                     </span>
                     <div className="flex flex-col gap-0.5">
                       <a
                         href={`mailto:${officeSettings.email}`}
-                        className="text-sm font-semibold text-white hover:text-[#f6e088] transition-colors"
+                        className="text-sm font-semibold text-white hover:text-[#ffd23f] transition-colors"
                       >
                         {officeSettings.email}
                       </a>
                       {officeSettings.documentEmail && (
                         <a
                           href={`mailto:${officeSettings.documentEmail}`}
-                          className="text-xs text-slate-300 hover:text-[#f6e088] transition-colors"
+                          className="text-xs text-slate-300 hover:text-[#ffd23f] transition-colors"
                         >
                           {officeSettings.documentEmail} <span className="text-[10px] text-slate-400">(Documentos &amp; Jurídico)</span>
                         </a>
@@ -205,11 +205,11 @@ export const ContactSection: React.FC = () => {
 
                 {/* Endereço & Localização */}
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] flex items-center justify-center flex-shrink-0 text-[#f6e088]">
+                  <div className="w-11 h-11 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] flex items-center justify-center flex-shrink-0 text-[#ffd23f]">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs uppercase font-bold text-[#c5a059] tracking-wider block">
+                    <span className="text-xs uppercase font-bold text-[#e5b31a] tracking-wider block">
                       Endereço &amp; Localização
                     </span>
                     <p className="text-sm text-slate-200 font-medium">
@@ -222,9 +222,9 @@ export const ContactSection: React.FC = () => {
                       href={officeSettings.mapsUrl || `https://maps.google.com/?q=${encodeURIComponent(`${officeSettings.address}, ${officeSettings.cityState}`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs text-[#f6e088] hover:text-white font-bold mt-2 bg-white/10 px-3 py-1 rounded border border-[#c5a059]/40 transition-colors"
+                      className="inline-flex items-center gap-1.5 text-xs text-[#ffd23f] hover:text-white font-bold mt-2 bg-white/10 px-3 py-1 rounded border border-[#e5b31a]/40 transition-colors"
                     >
-                      <MapPin className="w-3 h-3 text-[#c5a059]" />
+                      <MapPin className="w-3 h-3 text-[#e5b31a]" />
                       <span>Abrir no Google Maps / Traçar Rota</span>
                     </a>
                   </div>
@@ -232,11 +232,11 @@ export const ContactSection: React.FC = () => {
 
                 {/* Horário */}
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] flex items-center justify-center flex-shrink-0 text-[#f6e088]">
+                  <div className="w-11 h-11 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] flex items-center justify-center flex-shrink-0 text-[#ffd23f]">
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs uppercase font-bold text-[#c5a059] tracking-wider block">
+                    <span className="text-xs uppercase font-bold text-[#e5b31a] tracking-wider block">
                       Horário de Funcionamento
                     </span>
                     <p className="text-sm text-slate-200">
@@ -249,7 +249,7 @@ export const ContactSection: React.FC = () => {
 
             {/* Privacy & LGPD reminder card */}
             <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex items-start gap-3">
-              <ShieldCheck className="w-5 h-5 text-[#b38e42] flex-shrink-0 mt-0.5" />
+              <ShieldCheck className="w-5 h-5 text-[#b8860b] flex-shrink-0 mt-0.5" />
               <div>
                 <h4 className="text-xs font-bold text-[#240710] uppercase">
                   Proteção de Dados &amp; Sigilo Profissional
@@ -290,7 +290,7 @@ export const ContactSection: React.FC = () => {
                           value={formData.name}
                           onChange={handleChange}
                           placeholder="Ex: João da Silva"
-                          className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all"
+                          className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all"
                         />
                       </div>
 
@@ -306,7 +306,7 @@ export const ContactSection: React.FC = () => {
                           value={formData.phone}
                           onChange={handleChange}
                           placeholder="Ex: (11) 99999-8888"
-                          className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all"
+                          className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all"
                         />
                       </div>
                     </div>
@@ -323,7 +323,7 @@ export const ContactSection: React.FC = () => {
                           value={formData.email}
                           onChange={handleChange}
                           placeholder="Ex: joao@email.com"
-                          className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all"
+                          className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all"
                         />
                       </div>
 
@@ -336,7 +336,7 @@ export const ContactSection: React.FC = () => {
                           name="practiceArea"
                           value={formData.practiceArea}
                           onChange={handleChange}
-                          className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all"
+                          className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all"
                         >
                           {practiceAreas.map((area) => (
                             <option key={area.id} value={area.title}>
@@ -358,7 +358,7 @@ export const ContactSection: React.FC = () => {
                         value={formData.subject}
                         onChange={handleChange}
                         placeholder="Ex: Demissão sem justa causa / Cobrança de horas extras"
-                        className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all"
+                        className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg px-4 py-2.5 text-sm text-slate-900 focus:outline-none transition-all"
                       />
                     </div>
 
@@ -374,7 +374,7 @@ export const ContactSection: React.FC = () => {
                         value={formData.description}
                         onChange={handleChange}
                         placeholder="Conte detalhes como: há quanto tempo trabalhava na empresa, se tinha carteira assinada, valores não recebidos ou motivo da saída..."
-                        className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-lg p-4 text-sm text-slate-900 focus:outline-none transition-all resize-none"
+                        className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-lg p-4 text-sm text-slate-900 focus:outline-none transition-all resize-none"
                       />
                     </div>
 
@@ -383,7 +383,7 @@ export const ContactSection: React.FC = () => {
                       disabled={submitting}
                       className="w-full bg-[#240710] hover:bg-[#3d0f1e] text-white font-bold text-xs uppercase tracking-wider py-4 px-6 rounded-lg transition-all shadow-md flex items-center justify-center gap-2"
                     >
-                      <Send className="w-4 h-4 text-[#c5a059]" />
+                      <Send className="w-4 h-4 text-[#e5b31a]" />
                       <span>{submitting ? 'Registrando...' : 'Registrar Solicitação & Continuar'}</span>
                     </button>
                   </form>

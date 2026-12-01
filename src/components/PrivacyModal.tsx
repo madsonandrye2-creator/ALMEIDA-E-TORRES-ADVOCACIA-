@@ -16,7 +16,7 @@ export const PrivacyModal: React.FC<PrivacyModalProps> = ({ isOpen, type, onClos
 
   return createPortal(
     <div className="fixed inset-0 z-[100000] bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-      <div className="bg-white rounded-2xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl border border-[#c5a059]/40 relative max-h-[85vh] overflow-y-auto z-[100001]">
+      <div className="bg-white rounded-2xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl border border-[#e5b31a]/40 relative max-h-[85vh] overflow-y-auto z-[100001]">
         <button
           onClick={onClose}
           className="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-700 rounded-full hover:bg-slate-100 transition-colors"
@@ -25,11 +25,11 @@ export const PrivacyModal: React.FC<PrivacyModalProps> = ({ isOpen, type, onClos
         </button>
 
         <div className="flex items-center gap-3 mb-6 pb-4 border-b border-slate-100">
-          <div className="w-10 h-10 rounded-lg bg-[#240710] text-[#c5a059] flex items-center justify-center">
+          <div className="w-10 h-10 rounded-lg bg-[#240710] text-[#e5b31a] flex items-center justify-center">
             {type === 'privacy' ? <ShieldCheck className="w-5 h-5" /> : <FileText className="w-5 h-5" />}
           </div>
           <div>
-            <span className="text-xs uppercase font-bold text-[#c5a059] tracking-wider">Conformidade Legal &amp; OAB</span>
+            <span className="text-xs uppercase font-bold text-[#e5b31a] tracking-wider">Conformidade Legal &amp; OAB</span>
             <h3 className="font-serif-title text-xl font-bold text-[#240710]">
               {type === 'privacy' ? 'Política de Privacidade & Proteção de Dados (LGPD)' : 'Termos de Uso do Portal Institucional'}
             </h3>

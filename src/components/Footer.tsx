@@ -47,7 +47,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-[#180309] text-white border-t border-[#c5a059]/30 relative overflow-hidden">
+    <footer className="bg-[#180309] text-white border-t border-[#e5b31a]/30 relative overflow-hidden">
       {/* Upper Footer Block */}
       <div className="max-w-7xl mx-auto px-4 sm:px-8 pt-16 pb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
@@ -69,7 +69,7 @@ export const Footer: React.FC = () => {
                 href={officeSettings.socialInstagram || 'https://instagram.com'}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#c5a059] hover:text-[#180309] border border-white/10 flex items-center justify-center text-slate-300 transition-all"
+                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#e5b31a] hover:text-[#180309] border border-white/10 flex items-center justify-center text-slate-300 transition-all"
                 title="Instagram"
               >
                 <Instagram className="w-4 h-4" />
@@ -78,7 +78,7 @@ export const Footer: React.FC = () => {
                 href={officeSettings.socialLinkedin || 'https://linkedin.com'}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#c5a059] hover:text-[#180309] border border-white/10 flex items-center justify-center text-slate-300 transition-all"
+                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#e5b31a] hover:text-[#180309] border border-white/10 flex items-center justify-center text-slate-300 transition-all"
                 title="LinkedIn"
               >
                 <Linkedin className="w-4 h-4" />
@@ -87,7 +87,7 @@ export const Footer: React.FC = () => {
                 href={officeSettings.socialFacebook || 'https://facebook.com'}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#c5a059] hover:text-[#180309] border border-white/10 flex items-center justify-center text-slate-300 transition-all"
+                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#e5b31a] hover:text-[#180309] border border-white/10 flex items-center justify-center text-slate-300 transition-all"
                 title="Facebook"
               >
                 <Facebook className="w-4 h-4" />
@@ -95,8 +95,8 @@ export const Footer: React.FC = () => {
             </div>
 
             <div className="pt-2">
-              <span className="inline-flex items-center gap-1.5 text-[11px] text-[#f6e088] bg-[#240710] px-3 py-1 rounded border border-[#c5a059]/30">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span className="inline-flex items-center gap-1.5 text-[11px] text-[#ffd23f] bg-[#240710] px-3 py-1 rounded border border-[#e5b31a]/30">
+                <ShieldCheck className="w-3.5 h-3.5 text-[#e5b31a]" />
                 Conforme Provimento OAB nº 205/2021
               </span>
             </div>
@@ -104,37 +104,37 @@ export const Footer: React.FC = () => {
 
           {/* Column 2: Quick Links */}
           <div className="lg:col-span-2 space-y-3">
-            <h4 className="font-serif-title text-sm font-bold text-[#f6e088] uppercase tracking-wider">
+            <h4 className="font-serif-title text-sm font-bold text-[#ffd23f] uppercase tracking-wider">
               Navegação
             </h4>
             <ul className="space-y-2 text-xs text-slate-300">
               <li>
-                <button onClick={() => scrollToSection('hero')} className="hover:text-[#c5a059] transition-colors">
+                <button onClick={() => scrollToSection('hero')} className="hover:text-[#e5b31a] transition-colors">
                   Início
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollToSection('sobre')} className="hover:text-[#c5a059] transition-colors">
+                <button onClick={() => scrollToSection('sobre')} className="hover:text-[#e5b31a] transition-colors">
                   O Escritório
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollToSection('areas')} className="hover:text-[#c5a059] transition-colors">
+                <button onClick={() => scrollToSection('areas')} className="hover:text-[#e5b31a] transition-colors">
                   Áreas de Atuação
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollToSection('equipe')} className="hover:text-[#c5a059] transition-colors">
+                <button onClick={() => scrollToSection('equipe')} className="hover:text-[#e5b31a] transition-colors">
                   Nossa Equipe (10 Advogados)
                 </button>
               </li>
               <li>
-                <button onClick={() => openAuthModal('client')} className="text-[#e5c158] font-bold hover:underline">
+                <button onClick={() => openAuthModal('client')} className="text-[#ffcb2f] font-bold hover:underline">
                   Acompanhe seu Processo
                 </button>
               </li>
               <li>
-                <button onClick={() => scrollToSection('contato')} className="hover:text-[#c5a059] transition-colors">
+                <button onClick={() => scrollToSection('contato')} className="hover:text-[#e5b31a] transition-colors">
                   Fale Conosco
                 </button>
               </li>
@@ -143,7 +143,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 3: Practice Areas */}
           <div className="lg:col-span-3 space-y-3">
-            <h4 className="font-serif-title text-sm font-bold text-[#f6e088] uppercase tracking-wider">
+            <h4 className="font-serif-title text-sm font-bold text-[#ffd23f] uppercase tracking-wider">
               Especialidades
             </h4>
             <ul className="space-y-2 text-xs text-slate-300">
@@ -151,7 +151,7 @@ export const Footer: React.FC = () => {
                 <li key={area.id}>
                   <button 
                     onClick={() => scrollToSection('areas')}
-                    className="hover:text-[#c5a059] text-left transition-colors truncate max-w-full block"
+                    className="hover:text-[#e5b31a] text-left transition-colors truncate max-w-full block"
                   >
                     {area.title}
                   </button>
@@ -162,30 +162,30 @@ export const Footer: React.FC = () => {
 
           {/* Column 4: Full Contacts */}
           <div className="lg:col-span-3 space-y-3">
-            <h4 className="font-serif-title text-sm font-bold text-[#f6e088] uppercase tracking-wider">
+            <h4 className="font-serif-title text-sm font-bold text-[#ffd23f] uppercase tracking-wider">
               Canais Oficiais
             </h4>
             <div className="space-y-2.5 text-xs text-slate-300">
               <div className="flex items-start gap-2">
-                <MessageCircle className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
+                <MessageCircle className="w-4 h-4 text-[#e5b31a] flex-shrink-0 mt-0.5" />
                 <a 
                   href={`https://wa.me/${officeSettings.whatsapp}`} 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="hover:text-[#f6e088] transition-colors"
+                  className="hover:text-[#ffd23f] transition-colors"
                 >
                   WhatsApp: {officeSettings.whatsappFormatted}
                 </a>
               </div>
 
               <div className="flex items-start gap-2">
-                <Phone className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
+                <Phone className="w-4 h-4 text-[#e5b31a] flex-shrink-0 mt-0.5" />
                 <div className="flex flex-col">
-                  <a href={`tel:${officeSettings.phone.replace(/\D/g, '')}`} className="hover:text-[#f6e088] transition-colors">
+                  <a href={`tel:${officeSettings.phone.replace(/\D/g, '')}`} className="hover:text-[#ffd23f] transition-colors">
                     Tel: {officeSettings.phone}
                   </a>
                   {officeSettings.secondaryPhone && (
-                    <a href={`tel:${officeSettings.secondaryPhone.replace(/\D/g, '')}`} className="text-[11px] text-slate-400 hover:text-[#f6e088] transition-colors">
+                    <a href={`tel:${officeSettings.secondaryPhone.replace(/\D/g, '')}`} className="text-[11px] text-slate-400 hover:text-[#ffd23f] transition-colors">
                       Plantão: {officeSettings.secondaryPhone}
                     </a>
                   )}
@@ -193,13 +193,13 @@ export const Footer: React.FC = () => {
               </div>
 
               <div className="flex items-start gap-2">
-                <Mail className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
+                <Mail className="w-4 h-4 text-[#e5b31a] flex-shrink-0 mt-0.5" />
                 <div className="flex flex-col">
-                  <a href={`mailto:${officeSettings.email}`} className="truncate hover:text-[#f6e088] transition-colors">
+                  <a href={`mailto:${officeSettings.email}`} className="truncate hover:text-[#ffd23f] transition-colors">
                     {officeSettings.email}
                   </a>
                   {officeSettings.documentEmail && (
-                    <a href={`mailto:${officeSettings.documentEmail}`} className="text-[11px] text-slate-400 truncate hover:text-[#f6e088] transition-colors">
+                    <a href={`mailto:${officeSettings.documentEmail}`} className="text-[11px] text-slate-400 truncate hover:text-[#ffd23f] transition-colors">
                       {officeSettings.documentEmail}
                     </a>
                   )}
@@ -207,7 +207,7 @@ export const Footer: React.FC = () => {
               </div>
 
               <div className="flex items-start gap-2">
-                <MapPin className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#e5b31a] flex-shrink-0 mt-0.5" />
                 <div>
                   <p>{officeSettings.address}</p>
                   <p className="text-[11px] text-slate-400">
@@ -217,7 +217,7 @@ export const Footer: React.FC = () => {
                     href={officeSettings.mapsUrl || `https://maps.google.com/?q=${encodeURIComponent(`${officeSettings.address}, ${officeSettings.cityState}`)}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[11px] text-[#f6e088] hover:underline block mt-0.5"
+                    className="text-[11px] text-[#ffd23f] hover:underline block mt-0.5"
                   >
                     Ver no Google Maps &rarr;
                   </a>
@@ -225,7 +225,7 @@ export const Footer: React.FC = () => {
               </div>
 
               <div className="flex items-start gap-2">
-                <Clock className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
+                <Clock className="w-4 h-4 text-[#e5b31a] flex-shrink-0 mt-0.5" />
                 <span>{officeSettings.workingHours}</span>
               </div>
             </div>
@@ -244,14 +244,14 @@ export const Footer: React.FC = () => {
           <div className="flex items-center space-x-4">
             <button
               onClick={() => setPrivacyModalState({ isOpen: true, type: 'privacy' })}
-              className="hover:text-[#f6e088] transition-colors"
+              className="hover:text-[#ffd23f] transition-colors"
             >
               Política de Privacidade (LGPD)
             </button>
             <span className="text-white/20">|</span>
             <button
               onClick={() => setPrivacyModalState({ isOpen: true, type: 'terms' })}
-              className="hover:text-[#f6e088] transition-colors"
+              className="hover:text-[#ffd23f] transition-colors"
             >
               Termos de Uso
             </button>
@@ -259,7 +259,7 @@ export const Footer: React.FC = () => {
 
           <button
             onClick={scrollToTop}
-            className="w-8 h-8 rounded-full bg-white/5 hover:bg-[#c5a059] hover:text-[#180309] flex items-center justify-center transition-colors"
+            className="w-8 h-8 rounded-full bg-white/5 hover:bg-[#e5b31a] hover:text-[#180309] flex items-center justify-center transition-colors"
             title="Voltar ao topo"
           >
             <ArrowUp className="w-4 h-4" />

@@ -139,8 +139,8 @@ export const WorkerRightsActionHub: React.FC = () => {
         
         {/* Section Header: Focused on Worker Pain-Points */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 bg-[#240710] text-[#f6e088] text-xs font-black px-4 py-1.5 rounded-full uppercase tracking-wider mb-3.5 shadow-md border border-[#c5a059]">
-            <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+          <div className="inline-flex items-center gap-2 bg-[#240710] text-[#ffd23f] text-xs font-black px-4 py-1.5 rounded-full uppercase tracking-wider mb-3.5 shadow-md border border-[#e5b31a]">
+            <Sparkles className="w-3.5 h-3.5 text-[#e5b31a]" />
             <span>Orientação Imediata ao Trabalhador</span>
           </div>
 
@@ -148,7 +148,7 @@ export const WorkerRightsActionHub: React.FC = () => {
             Identifique sua Situação e Saiba Seus Direitos
           </h2>
           
-          <div className="w-20 h-1 bg-[#c5a059] mx-auto mb-5 rounded-full" />
+          <div className="w-20 h-1 bg-[#e5b31a] mx-auto mb-5 rounded-full" />
 
           <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
             Selecione o problema que você está enfrentando no trabalho para falar diretamente com um advogado especialista e receber uma análise sem custos:
@@ -166,11 +166,11 @@ export const WorkerRightsActionHub: React.FC = () => {
                 key={card.id}
                 onMouseEnter={() => setSelectedCase(card.id)}
                 onMouseLeave={() => setSelectedCase(null)}
-                className="bg-white rounded-2xl p-6 border-2 border-slate-200 hover:border-[#c5a059] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group relative overflow-hidden"
+                className="bg-white rounded-2xl p-6 border-2 border-slate-200 hover:border-[#e5b31a] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group relative overflow-hidden"
               >
                 {/* Top Badge */}
                 <div className="flex items-center justify-between gap-2 mb-4">
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#240710] to-[#3d0f1e] text-[#f6e088] border border-[#c5a059]/60 flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#240710] to-[#3d0f1e] text-[#ffd23f] border border-[#e5b31a]/60 flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
                     <Icon className="w-6 h-6" />
                   </div>
 
@@ -206,11 +206,11 @@ export const WorkerRightsActionHub: React.FC = () => {
         </div>
 
         {/* 4 Guarantees for the Consumer / Worker */}
-        <div className="bg-gradient-to-br from-[#180309] via-[#240710] to-[#3d0f1e] rounded-3xl p-8 sm:p-10 text-white border border-[#c5a059]/50 shadow-2xl relative overflow-hidden mb-16">
-          <div className="absolute top-0 right-0 w-96 h-96 bg-[#c5a059]/15 rounded-full blur-3xl pointer-events-none" />
+        <div className="bg-gradient-to-br from-[#180309] via-[#240710] to-[#3d0f1e] rounded-3xl p-8 sm:p-10 text-white border border-[#e5b31a]/50 shadow-2xl relative overflow-hidden mb-16">
+          <div className="absolute top-0 right-0 w-96 h-96 bg-[#e5b31a]/15 rounded-full blur-3xl pointer-events-none" />
 
           <div className="text-center max-w-2xl mx-auto mb-8 relative z-10">
-            <h3 className="font-serif-title text-2xl sm:text-3xl font-black text-[#f6e088] mb-2">
+            <h3 className="font-serif-title text-2xl sm:text-3xl font-black text-[#ffd23f] mb-2">
               Segurança e Tranquilidade para Você
             </h3>
             <p className="text-slate-300 text-sm">
@@ -219,8 +219,8 @@ export const WorkerRightsActionHub: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 relative z-10">
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-[#c5a059] transition-all">
-              <div className="w-10 h-10 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] text-[#f6e088] flex items-center justify-center mb-3">
+            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-[#e5b31a] transition-all">
+              <div className="w-10 h-10 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] text-[#ffd23f] flex items-center justify-center mb-3">
                 <CheckCircle2 className="w-5 h-5" />
               </div>
               <h4 className="font-bold text-sm text-white mb-1">Análise Sem Custos</h4>
@@ -229,8 +229,8 @@ export const WorkerRightsActionHub: React.FC = () => {
               </p>
             </div>
 
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-[#c5a059] transition-all">
-              <div className="w-10 h-10 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] text-[#f6e088] flex items-center justify-center mb-3">
+            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-[#e5b31a] transition-all">
+              <div className="w-10 h-10 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] text-[#ffd23f] flex items-center justify-center mb-3">
                 <Coins className="w-5 h-5" />
               </div>
               <h4 className="font-bold text-sm text-white mb-1">Honorários no Êxito</h4>
@@ -239,8 +239,8 @@ export const WorkerRightsActionHub: React.FC = () => {
               </p>
             </div>
 
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-[#c5a059] transition-all">
-              <div className="w-10 h-10 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] text-[#f6e088] flex items-center justify-center mb-3">
+            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-[#e5b31a] transition-all">
+              <div className="w-10 h-10 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] text-[#ffd23f] flex items-center justify-center mb-3">
                 <Lock className="w-5 h-5" />
               </div>
               <h4 className="font-bold text-sm text-white mb-1">Sigilo Absoluto</h4>
@@ -249,8 +249,8 @@ export const WorkerRightsActionHub: React.FC = () => {
               </p>
             </div>
 
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-[#c5a059] transition-all">
-              <div className="w-10 h-10 rounded-lg bg-[#c5a059]/20 border border-[#c5a059] text-[#f6e088] flex items-center justify-center mb-3">
+            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-[#e5b31a] transition-all">
+              <div className="w-10 h-10 rounded-lg bg-[#e5b31a]/20 border border-[#e5b31a] text-[#ffd23f] flex items-center justify-center mb-3">
                 <Briefcase className="w-5 h-5" />
               </div>
               <h4 className="font-bold text-sm text-white mb-1">Acompanhamento 24h</h4>
@@ -264,8 +264,8 @@ export const WorkerRightsActionHub: React.FC = () => {
         {/* Real Testimonials from Workers */}
         <div className="mb-8">
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#b38e42] bg-amber-50 px-3 py-1 rounded-md border border-amber-200/60 mb-2">
-              <Star className="w-3.5 h-3.5 fill-[#c5a059] text-[#c5a059]" />
+            <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#b8860b] bg-amber-50 px-3 py-1 rounded-md border border-amber-200/60 mb-2">
+              <Star className="w-3.5 h-3.5 fill-[#e5b31a] text-[#e5b31a]" />
               <span>Avaliações Verificadas (4.9/5 estrelas)</span>
             </div>
             <h3 className="font-serif-title text-2xl sm:text-3xl font-bold text-[#240710]">
@@ -275,7 +275,7 @@ export const WorkerRightsActionHub: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {clientTestimonials.map((t, idx) => (
-              <div key={idx} className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between space-y-4 hover:border-[#c5a059] transition-all">
+              <div key={idx} className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between space-y-4 hover:border-[#e5b31a] transition-all">
                 <div className="space-y-3">
                   <div className="flex items-center gap-1">
                     {[...Array(t.stars)].map((_, i) => (

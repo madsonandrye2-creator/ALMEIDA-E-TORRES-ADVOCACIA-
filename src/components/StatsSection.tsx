@@ -40,9 +40,9 @@ export const StatsSection: React.FC = () => {
   ];
 
   return (
-    <section className="py-16 bg-[#240710] text-white relative overflow-hidden border-y border-[#c5a059]/30">
+    <section className="py-16 bg-[#240710] text-white relative overflow-hidden border-y border-[#e5b31a]/30">
       {/* Background accents */}
-      <div className="absolute inset-0 bg-[radial-gradient(#c5a059_1px,transparent_1px)] [background-size:32px_32px] opacity-5 pointer-events-none" />
+      <div className="absolute inset-0 bg-[radial-gradient(#e5b31a_1px,transparent_1px)] [background-size:32px_32px] opacity-5 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         {currentUser?.role === 'admin' && (
@@ -51,7 +51,7 @@ export const StatsSection: React.FC = () => {
           </div>
         )}
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <h2 className="text-xs font-bold uppercase tracking-widest text-[#f6e088] mb-2">
+          <h2 className="text-xs font-bold uppercase tracking-widest text-[#ffd23f] mb-2">
             Resultados &amp; Credibilidade
           </h2>
           <p className="font-serif-title text-2xl sm:text-3xl font-bold text-white">
@@ -65,12 +65,12 @@ export const StatsSection: React.FC = () => {
             return (
               <div 
                 key={idx}
-                className="bg-[#180309]/70 border border-[#c5a059]/30 rounded-xl p-5 text-center hover:border-[#c5a059] transition-all hover:-translate-y-1 shadow-lg group"
+                className="bg-[#180309]/70 border border-[#e5b31a]/30 rounded-xl p-5 text-center hover:border-[#e5b31a] transition-all hover:-translate-y-1 shadow-lg group"
               >
-                <div className="w-10 h-10 rounded-full bg-[#c5a059]/10 text-[#f6e088] mx-auto flex items-center justify-center mb-3 group-hover:bg-[#c5a059] group-hover:text-[#180309] transition-colors">
+                <div className="w-10 h-10 rounded-full bg-[#e5b31a]/10 text-[#ffd23f] mx-auto flex items-center justify-center mb-3 group-hover:bg-[#e5b31a] group-hover:text-[#180309] transition-colors">
                   <Icon className="w-5 h-5" />
                 </div>
-                <div className="font-serif-title text-2xl sm:text-3xl font-extrabold text-[#f6e088] tracking-tight mb-1">
+                <div className="font-serif-title text-2xl sm:text-3xl font-extrabold text-[#ffd23f] tracking-tight mb-1">
                   {stat.value}
                 </div>
                 <div className="text-xs sm:text-sm font-bold text-white mb-1">

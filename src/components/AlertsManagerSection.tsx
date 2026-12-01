@@ -89,13 +89,13 @@ export const AlertsManagerSection: React.FC = () => {
     <div className="space-y-8 animate-fade-in">
       
       {/* Header Banner */}
-      <div className="bg-gradient-to-br from-[#180309] via-[#240710] to-[#3d0f1e] text-white p-6 sm:p-8 rounded-2xl border-2 border-[#c5a059]/40 shadow-xl relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-80 h-80 bg-[#c5a059]/10 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
+      <div className="bg-gradient-to-br from-[#180309] via-[#240710] to-[#3d0f1e] text-white p-6 sm:p-8 rounded-2xl border-2 border-[#e5b31a]/40 shadow-xl relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-80 h-80 bg-[#e5b31a]/10 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
         
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
             <div className="flex items-center gap-2 mb-2">
-              <span className="bg-[#c5a059] text-[#180309] font-black text-[11px] uppercase tracking-wider px-2.5 py-0.5 rounded flex items-center gap-1.5 shadow-sm">
+              <span className="bg-[#e5b31a] text-[#180309] font-black text-[11px] uppercase tracking-wider px-2.5 py-0.5 rounded flex items-center gap-1.5 shadow-sm">
                 <Bell className="w-3.5 h-3.5" />
                 CENTRAL DE AVISOS EM TEMPO REAL
               </span>
@@ -126,7 +126,7 @@ export const AlertsManagerSection: React.FC = () => {
                 onClick={markAllAlertsAsRead}
                 className="bg-white/10 hover:bg-white/20 text-white border border-white/20 text-xs font-bold px-3.5 py-2.5 rounded-xl transition-all flex items-center gap-2 cursor-pointer shadow-sm"
               >
-                <CheckCheck className="w-4 h-4 text-[#c5a059]" />
+                <CheckCheck className="w-4 h-4 text-[#e5b31a]" />
                 <span>Marcar Todas como Lidas</span>
               </button>
             )}
@@ -152,7 +152,7 @@ export const AlertsManagerSection: React.FC = () => {
       <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 shadow-sm">
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center flex-shrink-0">
-            <Zap className="w-5 h-5 text-[#c5a059]" />
+            <Zap className="w-5 h-5 text-[#e5b31a]" />
           </div>
           <div>
             <h4 className="text-xs sm:text-sm font-bold text-[#240710]">
@@ -183,9 +183,9 @@ export const AlertsManagerSection: React.FC = () => {
 
           <button
             onClick={() => triggerTestAlert('maintenance')}
-            className="flex-1 sm:flex-none bg-[#240710] hover:bg-[#3d0f1e] text-[#f6e088] border border-[#c5a059]/40 font-bold text-xs px-3.5 py-2 rounded-lg transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+            className="flex-1 sm:flex-none bg-[#240710] hover:bg-[#3d0f1e] text-[#ffd23f] border border-[#e5b31a]/40 font-bold text-xs px-3.5 py-2 rounded-lg transition-all flex items-center justify-center gap-1.5 cursor-pointer"
           >
-            <Activity className="w-3.5 h-3.5 text-[#c5a059]" />
+            <Activity className="w-3.5 h-3.5 text-[#e5b31a]" />
             <span>Diagnóstico do Sistema</span>
           </button>
         </div>
@@ -198,7 +198,7 @@ export const AlertsManagerSection: React.FC = () => {
           className="w-full px-6 py-4 bg-slate-50 hover:bg-slate-100/80 border-b border-slate-200 flex items-center justify-between transition-colors text-left cursor-pointer"
         >
           <div className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded-lg bg-[#240710] text-[#c5a059] flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-[#240710] text-[#e5b31a] flex items-center justify-center">
               <Sliders className="w-4 h-4" />
             </div>
             <div>
@@ -237,7 +237,7 @@ export const AlertsManagerSection: React.FC = () => {
                   value={tempConfig.adminWhatsapp}
                   onChange={(e) => setTempConfig({ ...tempConfig, adminWhatsapp: e.target.value })}
                   placeholder="5511999998888 ou (11) 99999-8888"
-                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-xl p-3 text-xs font-semibold text-slate-800 outline-none transition-all"
+                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-xl p-3 text-xs font-semibold text-slate-800 outline-none transition-all"
                 />
                 <p className="text-[11px] text-slate-500 mt-1">
                   Número do proprietário/administrador com DDD para disparo automático no WhatsApp.
@@ -255,7 +255,7 @@ export const AlertsManagerSection: React.FC = () => {
                   value={tempConfig.adminEmail}
                   onChange={(e) => setTempConfig({ ...tempConfig, adminEmail: e.target.value })}
                   placeholder="madsonandrye2@gmail.com"
-                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#c5a059] focus:bg-white rounded-xl p-3 text-xs font-semibold text-slate-800 outline-none transition-all"
+                  className="w-full bg-slate-50 border border-slate-300 focus:border-[#e5b31a] focus:bg-white rounded-xl p-3 text-xs font-semibold text-slate-800 outline-none transition-all"
                 />
                 <p className="text-[11px] text-slate-500 mt-1">
                   E-mail oficial para receber relatórios técnicos e alertas do sistema.
@@ -270,12 +270,12 @@ export const AlertsManagerSection: React.FC = () => {
               </h4>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                <label className="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:border-[#c5a059]/60 hover:bg-slate-50/60 cursor-pointer transition-all">
+                <label className="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:border-[#e5b31a]/60 hover:bg-slate-50/60 cursor-pointer transition-all">
                   <input
                     type="checkbox"
                     checked={tempConfig.notifyOnNewAccount}
                     onChange={(e) => setTempConfig({ ...tempConfig, notifyOnNewAccount: e.target.checked })}
-                    className="mt-0.5 w-4 h-4 text-[#c5a059] rounded border-slate-300 focus:ring-[#c5a059]"
+                    className="mt-0.5 w-4 h-4 text-[#e5b31a] rounded border-slate-300 focus:ring-[#e5b31a]"
                   />
                   <div>
                     <span className="font-bold text-xs text-[#240710] block">
@@ -287,7 +287,7 @@ export const AlertsManagerSection: React.FC = () => {
                   </div>
                 </label>
 
-                <label className="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:border-[#c5a059]/60 hover:bg-slate-50/60 cursor-pointer transition-all">
+                <label className="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:border-[#e5b31a]/60 hover:bg-slate-50/60 cursor-pointer transition-all">
                   <input
                     type="checkbox"
                     checked={tempConfig.notifyOnSystemError}
@@ -304,12 +304,12 @@ export const AlertsManagerSection: React.FC = () => {
                   </div>
                 </label>
 
-                <label className="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:border-[#c5a059]/60 hover:bg-slate-50/60 cursor-pointer transition-all">
+                <label className="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:border-[#e5b31a]/60 hover:bg-slate-50/60 cursor-pointer transition-all">
                   <input
                     type="checkbox"
                     checked={tempConfig.notifyOnContactRequest}
                     onChange={(e) => setTempConfig({ ...tempConfig, notifyOnContactRequest: e.target.checked })}
-                    className="mt-0.5 w-4 h-4 text-[#c5a059] rounded border-slate-300 focus:ring-[#c5a059]"
+                    className="mt-0.5 w-4 h-4 text-[#e5b31a] rounded border-slate-300 focus:ring-[#e5b31a]"
                   />
                   <div>
                     <span className="font-bold text-xs text-[#240710] block">
@@ -321,16 +321,16 @@ export const AlertsManagerSection: React.FC = () => {
                   </div>
                 </label>
 
-                <label className="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:border-[#c5a059]/60 hover:bg-slate-50/60 cursor-pointer transition-all">
+                <label className="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:border-[#e5b31a]/60 hover:bg-slate-50/60 cursor-pointer transition-all">
                   <input
                     type="checkbox"
                     checked={tempConfig.soundAlertsEnabled}
                     onChange={(e) => setTempConfig({ ...tempConfig, soundAlertsEnabled: e.target.checked })}
-                    className="mt-0.5 w-4 h-4 text-[#c5a059] rounded border-slate-300 focus:ring-[#c5a059]"
+                    className="mt-0.5 w-4 h-4 text-[#e5b31a] rounded border-slate-300 focus:ring-[#e5b31a]"
                   />
                   <div>
                     <span className="font-bold text-xs text-[#240710] block flex items-center gap-1">
-                      <Volume2 className="w-3.5 h-3.5 text-[#c5a059]" />
+                      <Volume2 className="w-3.5 h-3.5 text-[#e5b31a]" />
                       Sons de Alerta (Áudio)
                     </span>
                     <span className="text-[11px] text-slate-500 leading-tight block mt-0.5">
@@ -339,12 +339,12 @@ export const AlertsManagerSection: React.FC = () => {
                   </div>
                 </label>
 
-                <label className="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:border-[#c5a059]/60 hover:bg-slate-50/60 cursor-pointer transition-all">
+                <label className="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 hover:border-[#e5b31a]/60 hover:bg-slate-50/60 cursor-pointer transition-all">
                   <input
                     type="checkbox"
                     checked={tempConfig.browserNotificationsEnabled}
                     onChange={(e) => setTempConfig({ ...tempConfig, browserNotificationsEnabled: e.target.checked })}
-                    className="mt-0.5 w-4 h-4 text-[#c5a059] rounded border-slate-300 focus:ring-[#c5a059]"
+                    className="mt-0.5 w-4 h-4 text-[#e5b31a] rounded border-slate-300 focus:ring-[#e5b31a]"
                   />
                   <div>
                     <span className="font-bold text-xs text-[#240710] block flex items-center gap-1">
@@ -373,7 +373,7 @@ export const AlertsManagerSection: React.FC = () => {
                 type="submit"
                 className="bg-[#240710] hover:bg-[#3d0f1e] text-white font-bold text-xs px-6 py-2.5 rounded-xl shadow-md transition-all flex items-center gap-2 cursor-pointer"
               >
-                <Check className="w-4 h-4 text-[#c5a059]" />
+                <Check className="w-4 h-4 text-[#e5b31a]" />
                 <span>Salvar Preferências</span>
               </button>
             </div>
@@ -387,7 +387,7 @@ export const AlertsManagerSection: React.FC = () => {
         <div className="p-4 sm:p-6 border-b border-slate-100 flex flex-wrap items-center justify-between gap-4">
           <div>
             <h3 className="font-serif-title font-bold text-lg text-[#240710] flex items-center gap-2">
-              <Activity className="w-5 h-5 text-[#c5a059]" />
+              <Activity className="w-5 h-5 text-[#e5b31a]" />
               <span>Registro de Alertas do Sistema</span>
               <span className="text-xs bg-slate-100 text-slate-700 px-2 py-0.5 rounded-full font-mono font-bold">
                 {systemAlerts.length}
@@ -471,7 +471,7 @@ export const AlertsManagerSection: React.FC = () => {
                 <div
                   key={alert.id}
                   className={`p-4 sm:p-6 transition-colors ${
-                    !alert.read ? 'bg-amber-50/40 border-l-4 border-l-[#c5a059]' : 'hover:bg-slate-50/50'
+                    !alert.read ? 'bg-amber-50/40 border-l-4 border-l-[#e5b31a]' : 'hover:bg-slate-50/50'
                   }`}
                 >
                   <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
@@ -502,7 +502,7 @@ export const AlertsManagerSection: React.FC = () => {
                           </span>
 
                           {!alert.read && (
-                            <span className="bg-[#c5a059] text-[#180309] text-[10px] font-black px-1.5 py-0.2 rounded">
+                            <span className="bg-[#e5b31a] text-[#180309] text-[10px] font-black px-1.5 py-0.2 rounded">
                               NOVO
                             </span>
                           )}
